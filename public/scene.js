@@ -300,8 +300,22 @@ function carving() {
   return texture;
 }
 
+/** The soft bloom around a burning lamp. Fades with the material's opacity. */
+function haloMaterial() {
+  const map = drawn(128, 128, (g, w, h) => {
+    const fade = g.createRadialGradient(w / 2, h / 2, 0, w / 2, h / 2, w / 2);
+    fade.addColorStop(0, 'rgba(255,255,255,1)');
+    fade.addColorStop(0.18, 'rgba(255,255,255,.55)');
+    fade.addColorStop(0.5, 'rgba(255,255,255,.14)');
+    fade.addColorStop(1, 'rgba(255,255,255,0)');
+    g.fillStyle = fade;
+    g.fillRect(0, 0, w, h);
+  });
+  return new THREE.SpriteMaterial({ map, color: '#ffcf86', blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, opacity: 0 });
+}
+
 /** A slim wall chandelier: a turned stem, three curved arms with candle lights, and crystal drops. About 60 cm tall. */
-function wallChandelier(finish, flame, reflections) {
+function wallChandelier(finish, flame, halo, reflections) {
   const sconce = new THREE.Group();
   const crystal = new THREE.MeshStandardMaterial({ color: '#f4f6f8', roughness: 0.06, metalness: 0.35, envMap: reflections, envMapIntensity: 1.3, transparent: true, opacity: 0.72, flatShading: true });
   const wax = new THREE.MeshStandardMaterial({ color: '#f3ead8', roughness: 0.6 });
@@ -327,6 +341,10 @@ function wallChandelier(finish, flame, reflections) {
     part(cup, finish, x, y, z);
     part(candle, wax, x, y + 0.033, z);
     part(bulb, flame, x, y + 0.064, z);
+    const bloom = new THREE.Sprite(halo);
+    bloom.position.set(x, y + 0.084, z + 0.012);
+    bloom.scale.setScalar(0.17);
+    sconce.add(bloom);
     for (let i = 0; i < 5; i++) {
       const turn = (i / 5) * Math.PI * 2 + 0.3;
       drop(x + Math.cos(turn) * 0.019, y - 0.019, z + Math.sin(turn) * 0.019, 0.0048, 2.6);
@@ -366,10 +384,20 @@ function buildTablo(reflections) {
   lamp.add(touch);
   // The wall lights always stay in the scene, dark when unused: adding or removing lights makes three.js rebuild every shader.
   const flame = new THREE.MeshStandardMaterial({ color: '#fff4dd', roughness: 0.3, emissive: '#ffd08a', emissiveIntensity: 0 });
+  const halo = haloMaterial();
+  // Flat against the wall's direction: one that turned to the viewer would cut through the long shade.
+  const tubeHalo = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: halo.map, color: halo.color, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, opacity: 0 }));
+  // Light from the picture lamp that reaches the wall around it, so the lamp itself looks switched on.
+  const lampWash = [-1, 1].map(() => {
+    const wash = new THREE.PointLight('#ffd49a', 0, 2.6, 2);
+    lamp.add(wash);
+    return wash;
+  });
+  lamp.add(tubeHalo);
   const sconceMetal = { gold: metal('#c99a45', 0.24), silver: metal('#a4a8ae', 0.22) };
   const sconces = new THREE.Group();
   const washes = [-1, 1].map((side) => {
-    const sconce = wallChandelier(sconceMetal.gold, flame, reflections);
+    const sconce = wallChandelier(sconceMetal.gold, flame, halo, reflections);
     sconce.userData.side = side;
     sconces.add(sconce);
     const wash = new THREE.PointLight('#ffd49a', 0, 3.4, 2);
@@ -469,6 +497,9 @@ function buildTablo(reflections) {
     }
     touch.scale.set(long + 0.08, 0.14, reach + 0.06);
     touch.position.set(0, y, reach / 2 + 0.03);
+    tubeHalo.scale.set(long * 1.5, 0.2, 1);
+    tubeHalo.position.set(0, y - 0.004, reach + 0.024);
+    lampWash.forEach((wash, i) => wash.position.set((i ? 1 : -1) * long * 0.28, y + 0.03, reach));
     spots.forEach((spot, i) => {
       const x = (i - 1) * long * 0.38;
       spot.position.set(x, y - 0.012, reach);
@@ -491,7 +522,9 @@ function buildTablo(reflections) {
   }
 
   function shine() {
-    flame.emissiveIntensity = glowing * 2.6;
+    flame.emissiveIntensity = glowing * 3;
+    halo.opacity = tubeHalo.material.opacity = glowing;
+    for (const wash of lampWash) wash.intensity = glowing * 0.3;
     for (const wash of washes) wash.intensity = sconces.visible ? glowing * 0.75 : 0;
   }
   rebuild();
