@@ -58,6 +58,7 @@ the wall colour that suits it. Phones get one picture per row, swipe between pic
 - Automatic topics keep landscape pictures only (ratio 1.15 to 2.4). Pasted Pinterest links keep any shape.
 - Gold and silver frames are a moulding profile swept around the canvas (`public/moulding.js`).
 - The picture light hangs above every canvas. The button or a press on the lamp switches it. Switching it on dims the daylight.
+- In the room two long wall lights stand beside the picture. They follow its size and place, share its switch, and can be taken away.
 - The wall has procedural plaster relief, corner shading, skirting and ceiling moulding.
 - `share.cmd` (`--share`) opens the site to the local network for viewing. Only this computer can add or remove pictures.
 

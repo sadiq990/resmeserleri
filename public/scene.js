@@ -5,7 +5,7 @@ import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.j
 import { blockUv, cover } from './geometry.js';
 import { PROFILES, frameScale, frameWidth, moulding } from './moulding.js';
 
-export const WALLS = ['#e4dfd4', '#aebcae', '#2f5148', '#a9695a', '#3c4a5e', '#5b2c2e'];
+export const WALLS = ['#e4dfd4', '#f0e6d0', '#aebcae', '#2f5148', '#a9695a', '#3c4a5e', '#5b2c2e'];
 const DEPTH = 0.035;
 const ROOM = { width: 7.6, height: 2.85 };
 
@@ -300,7 +300,7 @@ function carving() {
   return texture;
 }
 
-/** The canvas block, its frame, and the picture light above it. */
+/** The canvas block, its frame, the picture light above it and the two wall lights beside it. */
 function buildTablo(reflections) {
   const group = new THREE.Group();
   const picture = new THREE.MeshStandardMaterial({ color: '#d9d4c9', roughness: 0.62 });
@@ -324,10 +324,20 @@ function buildTablo(reflections) {
   lamp.add(fixture);
   const touch = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), new THREE.MeshBasicMaterial({ visible: false }));
   lamp.add(touch);
+  // The wall lights always stay in the scene, dark when unused: adding or removing lights makes three.js rebuild every shader.
+  const opal = new THREE.MeshStandardMaterial({ color: '#fbf3e2', roughness: 0.4, emissive: '#ffd9a0', emissiveIntensity: 0 });
+  const sconces = new THREE.Group();
+  const washes = [-1, -1, 1, 1].map((side, i) => {
+    const wash = new THREE.PointLight('#ffd49a', 0, 3.2, 2);
+    wash.userData = { side, up: i % 2 ? 1 : -1 };
+    group.add(wash);
+    return wash;
+  });
+  let glowing = 0;
   const block = new THREE.Mesh(new THREE.BufferGeometry(), [picture, picture]);
   block.castShadow = block.receiveShadow = true;
   const frame = new THREE.Group();
-  group.add(block, frame, lamp);
+  group.add(block, frame, lamp, sconces);
   let size = { w: 0.9, h: 0.6 };
   let aspect = 1.5;
   let edge = 'wrap';
@@ -377,6 +387,7 @@ function buildTablo(reflections) {
       }
     }
     hangLamp();
+    hangSconces();
   }
 
   /** A slim tube across the top on curved arms, sized to the picture. */
@@ -421,14 +432,48 @@ function buildTablo(reflections) {
       spot.target.position.set(x * 1.5, -h * 0.18, 0);
     });
   }
+
+  /** One long upright light on each side: a slim metal back with an opal tube in front. */
+  function hangSconces() {
+    const { w, h } = size;
+    const long = Math.min(0.95, Math.max(0.5, h * 0.8));
+    const away = w / 2 + frameWidth(edge, w, h) + 0.24;
+    const finish = edge === 'silver' ? nickel : brass;
+    sconces.children.forEach((part) => part.geometry.dispose());
+    sconces.clear();
+    const part = (geometry, material, x, y, z) => {
+      const mesh = new THREE.Mesh(geometry, material);
+      mesh.position.set(x, y, z);
+      mesh.castShadow = material !== opal;
+      sconces.add(mesh);
+    };
+    for (const s of [-1, 1]) {
+      part(new RoundedBoxGeometry(0.05, long, 0.014, 3, 0.005), finish, s * away, 0, 0.007);
+      part(new THREE.CapsuleGeometry(0.019, long - 0.12, 8, 24), opal, s * away, 0, 0.062);
+      for (const end of [-1, 1]) {
+        part(new THREE.CylinderGeometry(0.022, 0.022, 0.035, 28), finish, s * away, end * (long / 2 - 0.045), 0.062);
+        part(new THREE.BoxGeometry(0.014, 0.014, 0.05), finish, s * away, end * (long / 2 - 0.045), 0.03);
+      }
+    }
+    for (const wash of washes) wash.position.set(wash.userData.side * away, wash.userData.up * long * 0.27, 0.24);
+  }
+
+  function shine() {
+    opal.emissiveIntensity = glowing * 1.5;
+    for (const wash of washes) wash.intensity = sconces.visible ? glowing * 0.34 : 0;
+  }
   rebuild();
   return {
     group,
     lamp: touch,
+    sconces,
+    showSconces(on) { sconces.visible = on; shine(); },
     /** Space taken above the canvas by the frame and the lamp. */
     get headroom() { return frameWidth(edge, size.w, size.h) + 0.15; },
     get sideroom() { return frameWidth(edge, size.w, size.h); },
     setGlow(amount) {
+      glowing = amount;
+      shine();
       glow.emissiveIntensity = amount * 2.4;
       for (const spot of spots) spot.intensity = amount * 2.6 * Math.sqrt(Math.max(0.3, size.h));
       for (const m of [...Object.values(gilt), brass, nickel]) m.envMapIntensity = 1 - 0.62 * amount;
@@ -486,6 +531,10 @@ export function createScene(canvas) {
     dirty = true;
   }
   let running = false, dirty = true, moving = null;
+  // Close up the wall lights would be cut off at the edges, so they belong to the room only.
+  let wantSconces = true;
+  const showSconces = () => { tablo.showSconces(wantSconces && (view === 'room' || moving !== null)); dirty = true; };
+  showSconces();
   const target = new THREE.Vector3();
 
   function pose() {
@@ -524,7 +573,10 @@ export function createScene(canvas) {
       const ease = k < 0.5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2;
       const goal = pose();
       place({ from: moving.from.clone().lerp(goal.from, ease), look: moving.look.clone().lerp(goal.look, ease) });
-      if (k === 1) moving = null;
+      if (k === 1) {
+        moving = null;
+        showSconces();
+      }
     }
     if (lit !== wantLit) {
       const step = calm.matches ? 1 : 0.045;
@@ -561,7 +613,7 @@ export function createScene(canvas) {
     canvas.classList.add('dragging');
     const point = onWallPlane(event);
     const hit = view === 'room' && point && ray.intersectObject(tablo.block).length > 0;
-    const onLamp = point && ray.intersectObject(tablo.lamp).length > 0;
+    const onLamp = point && (ray.intersectObject(tablo.lamp).length > 0 || (tablo.sconces.visible && ray.intersectObject(tablo.sconces).length > 0));
     drag = { id: event.pointerId, x: event.clientX, y: event.clientY, lamp: onLamp && [event.clientX, event.clientY], grab: hit ? point.sub(tablo.group.position) : null };
   });
   canvas.addEventListener('pointermove', (event) => {
@@ -632,14 +684,16 @@ export function createScene(canvas) {
     },
     setEdge(edge) { tablo.setEdge(edge); hangDefault(); if (!moving) place(pose()); },
     setLight(on) { wantLit = on ? 1 : 0; },
+    setSconces(on) { wantSconces = on; showSconces(); },
     onLamp(handler) { lampPressed = handler; },
     setWallColor(color) { room.wall.color.set(color); dirty = true; },
     setView(next) {
       if (next === view && !moving) return place(pose());
       view = next;
       [yaw, pitch] = next === 'close' ? [0.5, 0.06] : [0, 0.03];
-      if (calm.matches) return place(pose());
-      moving = { from: camera.position.clone(), look: target.clone(), start: performance.now() };
+      moving = calm.matches ? null : { from: camera.position.clone(), look: target.clone(), start: performance.now() };
+      showSconces();
+      if (!moving) place(pose());
     },
   };
 }

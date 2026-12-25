@@ -155,7 +155,7 @@ input[type=checkbox] { width: 1.2rem; height: 1.2rem; }
 .edges input:checked ~ i, .walls input:checked + i { outline: 3px solid var(--brass); outline-offset: 3px; }
 .edges input:focus-visible ~ span, .walls input:focus-visible + i { text-decoration: underline; box-shadow: 0 0 0 9px var(--text); }
 .edges input:focus-visible ~ span { box-shadow: none; }
-.controls .walls { grid-template-columns: repeat(6, 1fr); }
+.controls .walls { grid-template-columns: repeat(7, 1fr); }
 .walls i { display: block; height: 2.75rem; border-radius: 10px; }
 
 .studio-actions { position: sticky; bottom: 0; display: grid; gap: .6rem; margin: auto -1.75rem 0; padding: 1rem 1.75rem calc(1rem + env(safe-area-inset-bottom)); background: var(--wall-deep); border-top: 1px solid #ffffff1c; }

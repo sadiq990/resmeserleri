@@ -29,7 +29,7 @@ function repaint() {
 
 function setWall(on) {
   onWall = on;
-  $('walls').hidden = !on;
+  $('walls').hidden = $('sconces-row').hidden = !on;
   $('show').textContent = t(on ? 'showCanvas' : 'showWall');
   scene.setView(on ? 'room' : 'close');
 }
@@ -91,6 +91,7 @@ function setup() {
   $('strength').onchange = repaint;
   $('controls').onchange = (e) => {
     if (e.target.name === 'edge') scene.setEdge(e.target.value);
+    if (e.target.id === 'sconces') scene.setSconces(e.target.checked);
     if (e.target.name === 'wall') scene.setWallColor(e.target.value);
   };
   $('controls').onsubmit = (e) => e.preventDefault();
