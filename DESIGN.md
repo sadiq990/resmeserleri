@@ -65,6 +65,7 @@ the wall colour that suits it. Phones get one picture per row, swipe between pic
 
 - `npm run build` writes `dist/`: the page, its fonts, the used parts of three.js and `state.json`. No key, no personal wall.
 - `api/img.mjs` resizes pictures and only accepts addresses that are part of the site.
-- `SITE_PASSWORD` (Vercel environment variable) puts the whole site behind a password. Without it the build leaves out the
+- `SITE_PASSWORD` (Vercel environment variable) puts the whole site behind a sign-in page
+  (`lib/login.mjs`). A visitor is remembered for 90 days; a new password signs everyone out. Without it the build leaves out the
   Wallhaven art, because its artists did not permit republishing.
 - Topics are a snapshot. `npm run snapshot` copies the current ones from the local wall; build and publish again after it.

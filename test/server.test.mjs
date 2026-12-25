@@ -1,5 +1,5 @@
 import sharp from 'sharp';
-import { mayEnter } from '../lib/gate.mjs';
+import { isPassword, mayEnter, passCookie } from '../lib/gate.mjs';
 import { screenImage } from '../lib/image.mjs';
 import { published, publishedImages } from '../lib/published.mjs';
 import { spawn } from 'node:child_process';
@@ -246,10 +246,34 @@ test('the hosted image function refuses pictures that are not on the site', asyn
   assert.equal(status, 404);
 });
 
-test('the password gate opens only for the right password', () => {
-  const basic = (text) => `Basic ${Buffer.from(text).toString('base64')}`;
-  assert.ok(mayEnter(null, undefined) && mayEnter(basic('any:gizli:söz'), 'gizli:söz'));
-  for (const bad of [null, 'Basic', basic('any:wrong'), basic('any:'), 'Bearer x']) assert.ok(!mayEnter(bad, 'right'));
+test('only the right password gives a cookie that opens the site', async () => {
+  const cookie = passCookie('gizli söz').split(';')[0];
+  assert.ok(mayEnter(null, undefined) && mayEnter(`a=b; ${cookie}`, 'gizli söz'));
+  for (const bad of [null, '', 'tablo-visitor=', 'tablo-visitor=x', cookie]) assert.ok(!mayEnter(bad, 'new password'));
+  assert.ok(isPassword('right', 'right') && !isPassword('wrong', 'right') && !isPassword(undefined, 'right') && !isPassword('', ''));
+});
+
+test('before signing in only the sign-in page and what it shows are open', async (t) => {
+  process.env.SITE_PASSWORD = 'test only';
+  t.after(() => delete process.env.SITE_PASSWORD);
+  const { default: gate } = await import('../middleware.js');
+  const { default: login } = await import('../api/login.mjs');
+  const ask = (path, cookie = '') => gate(new Request(`https://x.test${path}`, { headers: { cookie } }));
+  const passed = (res) => res.headers.get('x-middleware-next') === '1';
+  for (const path of ['/state.json', '/api/state', '/app.js', '/img?u=x', '/vendor/fonts/../../state.json', '/vendor/three/build/three.module.js']) assert.equal(ask(path).status, 401, path);
+  const page = await ask('/?wrong').text();
+  assert.ok(page.includes('role="alert"') && !(await ask('/').text()).includes('role="alert"'));
+  for (const path of [...page.matchAll(/(?:url\(|src=")(\/[^)"]+)/g)].map((m) => m[1])) assert.ok(passed(ask(path)), path);
+  const send = async (body) => {
+    let answer;
+    const res = { writeHead: (status, headers) => ((answer = headers), res), end: () => res };
+    await login({ method: 'POST', body }, res);
+    return answer;
+  };
+  assert.deepEqual([(await send({ password: 'no' })).Location, (await send({ password: 'no' }))['Set-Cookie']], ['/?wrong', undefined]);
+  const good = await send('password=test+only');
+  assert.equal(good.Location, '/');
+  assert.ok(passed(ask('/state.json', good['Set-Cookie'].split(';')[0])));
 });
 
 test('screen pictures are resized and a dead address falls through to the next', async () => {
