@@ -42,6 +42,7 @@ button:disabled { opacity: .55; cursor: progress; }
 
 /* The opening wall: one real painting, whose lamp comes on once. */
 .hero { position: relative; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: clamp(2rem, 5vw, 6rem); min-height: min(100svh, 60rem); padding: 6rem var(--edge) 3.5rem; background: radial-gradient(120% 90% at 72% 30%, #24564c, var(--wall) 45%, var(--wall-deep)); overflow: hidden; }
+.hero-words { position: relative; z-index: 1; }
 .hero-words p { margin: 1.4rem 0 2rem; color: var(--text-soft); font-size: 1.125rem; max-width: 40ch; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
 .hero-wall { position: relative; display: grid; justify-items: center; }
