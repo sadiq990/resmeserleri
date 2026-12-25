@@ -1,0 +1,5371 @@
+[
+ {
+  "group": "main",
+  "id": "wallhaven-9mvqzw",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/9m/9mvqzw.jpg",
+  "original": "https://w.wallhaven.cc/full/9m/wallhaven-9mvqzw.jpg",
+  "width": 4096,
+  "height": 2730,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/9mvqzw",
+  "from": "wallhaven",
+  "title": {
+   "en": "Wanderer before a sunlit castle",
+   "az": "Günəşli qəsr önündə səyyah"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-wy751x",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/wy/wy751x.jpg",
+  "original": "https://w.wallhaven.cc/full/wy/wallhaven-wy751x.jpg",
+  "width": 5120,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/wy751x",
+  "from": "wallhaven",
+  "title": {
+   "en": "Walled town in the green valley",
+   "az": "Yaşıl dərədə qala şəhəri"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 180,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-6ly77w",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/6l/6ly77w.jpg",
+  "original": "https://w.wallhaven.cc/full/6l/wallhaven-6ly77w.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#000000",
+  "link": "https://wallhaven.cc/w/6ly77w",
+  "from": "wallhaven",
+  "title": {
+   "en": "Rider under the oak before the castle",
+   "az": "Qəsr önündə palıd altında atlı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A lone rider pulls the eye deep into the scene.",
+    "az": "Tək atlı baxışı mənzərənin içinə aparır."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "style": "romantic",
+  "id": "photo-116441194",
+  "detail": "Thomas Cole, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Thomas_Cole_-_The_Past_-_1838.jpg/960px-Thomas_Cole_-_The_Past_-_1838.jpg",
+  "width": 4547,
+  "height": 2916,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_The_Past_-_1838.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Past: castle and tournament ground",
+   "az": "Keçmiş: qəsr və turnir meydanı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Romantic light and grand nature. Turn on the picture light.",
+    "az": "Romantik işıq və əzəmətli təbiət. Tablo işığını yandır."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "pastoral",
+  "id": "photo-21997374",
+  "detail": "Aelbert Cuyp, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Aelbert_Cuyp_-_Landscape_with_cattle_-_Google_Art_Project.jpg/960px-Aelbert_Cuyp_-_Landscape_with_cattle_-_Google_Art_Project.jpg",
+  "width": 5898,
+  "height": 4228,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Aelbert_Cuyp_-_Landscape_with_cattle_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Herdsman with cattle in gold light",
+   "az": "Qızılı işıqda çoban və mal-qara"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Calm country life: animals, meadows and soft light.",
+    "az": "Sakit kənd həyatı: heyvanlar, çəmənlər və yumşaq işıq."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-yqxkxl",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/yq/yqxkxl.jpg",
+  "original": "https://w.wallhaven.cc/full/yq/wallhaven-yqxkxl.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/yqxkxl",
+  "from": "wallhaven",
+  "title": {
+   "en": "The great citadel and its bridge",
+   "az": "Böyük qala və körpüsü"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "style": "classical",
+  "id": "photo-21865987",
+  "detail": "Claude Lorrain, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Claude_Lorrain_%28Claude_Gell%C3%A9e%29_-_Landscape_with_Apollo_and_the_Muses_-_Google_Art_Project.jpg/960px-Claude_Lorrain_%28Claude_Gell%C3%A9e%29_-_Landscape_with_Apollo_and_the_Muses_-_Google_Art_Project.jpg",
+  "width": 4001,
+  "height": 2587,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Claude_Lorrain_(Claude_Gell%C3%A9e)_-_Landscape_with_Apollo_and_the_Muses_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Trees and a far blue river",
+   "az": "Ağaclar və uzaq mavi çay"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "An old master’s landscape: balance, trees and golden air.",
+    "az": "Köhnə ustanın mənzərəsi: tarazlıq, ağaclar və qızılı hava."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "city",
+  "id": "photo-21963257",
+  "detail": "Bernardo Bellotto, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Canaletto_-_Dresden_seen_from_the_Right_Bank_of_the_Elbe%2C_beneath_the_Augusts_Bridge_-_Google_Art_Project.jpg/960px-Canaletto_-_Dresden_seen_from_the_Right_Bank_of_the_Elbe%2C_beneath_the_Augusts_Bridge_-_Google_Art_Project.jpg",
+  "width": 6175,
+  "height": 3486,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Canaletto_-_Dresden_seen_from_the_Right_Bank_of_the_Elbe,_beneath_the_Augusts_Bridge_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Dresden from the river bank",
+   "az": "Çay sahilindən Drezden"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "An old European city painted window by window.",
+    "az": "Pəncərə-pəncərə çəkilmiş köhnə Avropa şəhəri."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-3qrdr6",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/3q/3qrdr6.jpg",
+  "original": "https://w.wallhaven.cc/full/3q/wallhaven-3qrdr6.jpg",
+  "width": 4421,
+  "height": 2500,
+  "color": "#999999",
+  "link": "https://wallhaven.cc/w/3qrdr6",
+  "from": "wallhaven",
+  "title": {
+   "en": "Castle above the village",
+   "az": "Kənd üstündə qəsr"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-oxerjl",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/ox/oxerjl.jpg",
+  "original": "https://w.wallhaven.cc/full/ox/wallhaven-oxerjl.jpg",
+  "width": 3840,
+  "height": 2225,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/oxerjl",
+  "from": "wallhaven",
+  "title": {
+   "en": "Citadel by the lake",
+   "az": "Göl kənarında qala"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-md5329",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/md/md5329.jpg",
+  "original": "https://w.wallhaven.cc/full/md/wallhaven-md5329.jpg",
+  "width": 3840,
+  "height": 2276,
+  "color": "#e7d8b1",
+  "link": "https://wallhaven.cc/w/md5329",
+  "from": "wallhaven",
+  "title": {
+   "en": "Rider and companion on the hill road",
+   "az": "Təpə yolunda atlı və yoldaşı"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "A lone rider pulls the eye deep into the scene.",
+    "az": "Tək atlı baxışı mənzərənin içinə aparır."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-21y179",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/21/21y179.jpg",
+  "original": "https://w.wallhaven.cc/full/21/wallhaven-21y179.jpg",
+  "width": 4096,
+  "height": 2304,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/21y179",
+  "from": "wallhaven",
+  "title": {
+   "en": "White city between the cliffs",
+   "az": "Qayalar arasında ağ şəhər"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-yq591g",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/yq/yq591g.jpg",
+  "original": "https://w.wallhaven.cc/full/yq/wallhaven-yq591g.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/yq591g",
+  "from": "wallhaven",
+  "title": {
+   "en": "Village below snowy mountains",
+   "az": "Qarlı dağlar altında kənd"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-md5z28",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/md/md5z28.jpg",
+  "original": "https://w.wallhaven.cc/full/md/wallhaven-md5z28.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#000000",
+  "link": "https://wallhaven.cc/w/md5z28",
+  "from": "wallhaven",
+  "title": {
+   "en": "Knight above the river valley",
+   "az": "Çay dərəsi üstündə cəngavər"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "A lone rider pulls the eye deep into the scene.",
+    "az": "Tək atlı baxışı mənzərənin içinə aparır."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "style": "romantic",
+  "id": "photo-16051617",
+  "detail": "Karl Friedrich Lessing, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Carl_Friedrich_Lessing_Romantische_Landschaft_mit_Klosteranlage.jpg/960px-Carl_Friedrich_Lessing_Romantische_Landschaft_mit_Klosteranlage.jpg",
+  "width": 5415,
+  "height": 4152,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Lessing_Romantische_Landschaft_mit_Klosteranlage.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Romantic landscape with a monastery",
+   "az": "Monastırlı romantik mənzərə"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Romantic light and grand nature. Turn on the picture light.",
+    "az": "Romantik işıq və əzəmətli təbiət. Tablo işığını yandır."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "pastoral",
+  "id": "photo-22000928",
+  "detail": "Aelbert Cuyp, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Cuyp%2C_Aelbert_-_Herdsmen_with_Cows_-_Google_Art_Project.jpg/960px-Cuyp%2C_Aelbert_-_Herdsmen_with_Cows_-_Google_Art_Project.jpg",
+  "width": 4927,
+  "height": 3439,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Cuyp,_Aelbert_-_Herdsmen_with_Cows_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Herdsmen with cows",
+   "az": "İnəklərlə çobanlar"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Calm country life: animals, meadows and soft light.",
+    "az": "Sakit kənd həyatı: heyvanlar, çəmənlər və yumşaq işıq."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-gwdm3e",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/gw/gwdm3e.jpg",
+  "original": "https://w.wallhaven.cc/full/gw/wallhaven-gwdm3e.jpg",
+  "width": 3840,
+  "height": 2413,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/gwdm3e",
+  "from": "wallhaven",
+  "title": {
+   "en": "Castle above green slopes",
+   "az": "Yaşıl yamaclar üstündə qəsr"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "style": "classical",
+  "id": "photo-21880100",
+  "detail": "Claude Lorrain, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Claude_Lorrain_-_Landscape_with_Nymph_and_Satyr_Dancing_-_Google_Art_Project.jpg/960px-Claude_Lorrain_-_Landscape_with_Nymph_and_Satyr_Dancing_-_Google_Art_Project.jpg",
+  "width": 6045,
+  "height": 4521,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Claude_Lorrain_-_Landscape_with_Nymph_and_Satyr_Dancing_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Dance by the temple ruins",
+   "az": "Məbəd xarabalığı yanında rəqs"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "An old master’s landscape: balance, trees and golden air.",
+    "az": "Köhnə ustanın mənzərəsi: tarazlıq, ağaclar və qızılı hava."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "city",
+  "id": "photo-21963767",
+  "detail": "Bernardo Bellotto, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Canaletto_-_View_of_the_Neumarkt_in_Dresden_from_the_J%C3%BCdenhofe_-_Google_Art_Project.jpg/960px-Canaletto_-_View_of_the_Neumarkt_in_Dresden_from_the_J%C3%BCdenhofe_-_Google_Art_Project.jpg",
+  "width": 4763,
+  "height": 2717,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Canaletto_-_View_of_the_Neumarkt_in_Dresden_from_the_J%C3%BCdenhofe_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "New Market square, Dresden",
+   "az": "Drezdendə Yeni Bazar meydanı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "An old European city painted window by window.",
+    "az": "Pəncərə-pəncərə çəkilmiş köhnə Avropa şəhəri."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-vm7715",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/vm/vm7715.jpg",
+  "original": "https://w.wallhaven.cc/full/vm/wallhaven-vm7715.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/vm7715",
+  "from": "wallhaven",
+  "title": {
+   "en": "Archer looking to the castle",
+   "az": "Qəsrə baxan oxatan"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-2yl6px",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/2y/2yl6px.jpg",
+  "original": "https://w.wallhaven.cc/full/2y/wallhaven-2yl6px.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#66cccc",
+  "link": "https://wallhaven.cc/w/2yl6px",
+  "from": "wallhaven",
+  "title": {
+   "en": "House under the cliff castle",
+   "az": "Qala qayası altında ev"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-e89w2r",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/e8/e89w2r.jpg",
+  "original": "https://w.wallhaven.cc/full/e8/wallhaven-e89w2r.jpg",
+  "width": 5000,
+  "height": 2367,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/e89w2r",
+  "from": "wallhaven",
+  "title": {
+   "en": "Rider on the windy meadow",
+   "az": "Küləkli çəmənlikdə atlı"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 180,
+   "wall": "#aebcae",
+   "note": {
+    "en": "A lone rider pulls the eye deep into the scene.",
+    "az": "Tək atlı baxışı mənzərənin içinə aparır."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-jedy6p",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/je/jedy6p.jpg",
+  "original": "https://w.wallhaven.cc/full/je/wallhaven-jedy6p.jpg",
+  "width": 3840,
+  "height": 2194,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/jedy6p",
+  "from": "wallhaven",
+  "title": {
+   "en": "Old keep by the mountains",
+   "az": "Dağlar yanında köhnə qala"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-6krgdw",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/6k/6krgdw.jpg",
+  "original": "https://w.wallhaven.cc/full/6k/wallhaven-6krgdw.png",
+  "width": 3840,
+  "height": 2160,
+  "color": "#000000",
+  "link": "https://wallhaven.cc/w/6krgdw",
+  "from": "wallhaven",
+  "title": {
+   "en": "Village hidden in the green",
+   "az": "Yaşıllıqda gizli kənd"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "style": "romantic",
+  "id": "photo-20517284",
+  "detail": "Karl Friedrich Lessing, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Lessing_Landscape_in_the_Eifel_Mountains.jpg/960px-Lessing_Landscape_in_the_Eifel_Mountains.jpg",
+  "width": 4975,
+  "height": 3444,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Lessing_Landscape_in_the_Eifel_Mountains.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Landscape in the Eifel mountains",
+   "az": "Eyfel dağlarında mənzərə"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Romantic light and grand nature. Turn on the picture light.",
+    "az": "Romantik işıq və əzəmətli təbiət. Tablo işığını yandır."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "pastoral",
+  "id": "photo-22149599",
+  "detail": "Cuyp, Aelbert (1620 - 1691) – Manner of Details on Google Ar, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cuyp%2C_Aelbert_-_Cattle_near_a_River_-_Google_Art_Project_%28577066%29.jpg/960px-Cuyp%2C_Aelbert_-_Cattle_near_a_River_-_Google_Art_Project_%28577066%29.jpg",
+  "width": 4725,
+  "height": 3755,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Cuyp,_Aelbert_-_Cattle_near_a_River_-_Google_Art_Project_(577066).jpg",
+  "from": "commons",
+  "title": {
+   "en": "Cattle by the river",
+   "az": "Çay kənarında mal-qara"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Calm country life: animals, meadows and soft light.",
+    "az": "Sakit kənd həyatı: heyvanlar, çəmənlər və yumşaq işıq."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-gw572q",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/gw/gw572q.jpg",
+  "original": "https://w.wallhaven.cc/full/gw/wallhaven-gw572q.jpg",
+  "width": 3840,
+  "height": 2147,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/gw572q",
+  "from": "wallhaven",
+  "title": {
+   "en": "Fortress on the hill",
+   "az": "Təpədə qala"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-e8o1ro",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/e8/e8o1ro.jpg",
+  "original": "https://w.wallhaven.cc/full/e8/wallhaven-e8o1ro.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#000000",
+  "link": "https://wallhaven.cc/w/e8o1ro",
+  "from": "wallhaven",
+  "title": {
+   "en": "Rider in a yellow meadow",
+   "az": "Sarı çəmənlikdə atlı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A lone rider pulls the eye deep into the scene.",
+    "az": "Tək atlı baxışı mənzərənin içinə aparır."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-7jpr13",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/7j/7jpr13.jpg",
+  "original": "https://w.wallhaven.cc/full/7j/wallhaven-7jpr13.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/7jpr13",
+  "from": "wallhaven",
+  "title": {
+   "en": "Gothic citadel in the green",
+   "az": "Yaşıllıqda qotik qala"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-1qp8w3",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/1q/1qp8w3.jpg",
+  "original": "https://w.wallhaven.cc/full/1q/wallhaven-1qp8w3.png",
+  "width": 3840,
+  "height": 2160,
+  "color": "#996633",
+  "link": "https://wallhaven.cc/w/1qp8w3",
+  "from": "wallhaven",
+  "title": {
+   "en": "Red-roofed island town",
+   "az": "Qırmızı damlı ada şəhəri"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "style": "classical",
+  "id": "photo-22000548",
+  "detail": "Claude Lorrain, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Claude_-_Landscape_with_a_Column_and_Figures_-_Google_Art_Project.jpg/960px-Claude_-_Landscape_with_a_Column_and_Figures_-_Google_Art_Project.jpg",
+  "width": 5878,
+  "height": 4362,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Claude_-_Landscape_with_a_Column_and_Figures_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Valley with an ancient column",
+   "az": "Antik sütunlu dərə"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "An old master’s landscape: balance, trees and golden air.",
+    "az": "Köhnə ustanın mənzərəsi: tarazlıq, ağaclar və qızılı hava."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "city",
+  "id": "photo-21976779",
+  "detail": "Bernardo Bellotto, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Bernardo_Bellotto%2C_called_Canaletto_-_Vienna_Viewed_from_the_Belvedere_Palace_-_Google_Art_Project.jpg/960px-Bernardo_Bellotto%2C_called_Canaletto_-_Vienna_Viewed_from_the_Belvedere_Palace_-_Google_Art_Project.jpg",
+  "width": 7403,
+  "height": 4663,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Bernardo_Bellotto,_called_Canaletto_-_Vienna_Viewed_from_the_Belvedere_Palace_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Vienna seen from above",
+   "az": "Yuxarıdan Vyana"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "An old European city painted window by window.",
+    "az": "Pəncərə-pəncərə çəkilmiş köhnə Avropa şəhəri."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-po2x53",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/po/po2x53.jpg",
+  "original": "https://w.wallhaven.cc/full/po/wallhaven-po2x53.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/po2x53",
+  "from": "wallhaven",
+  "title": {
+   "en": "Rider in green hills",
+   "az": "Yaşıl təpələrdə atlı"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "A lone rider pulls the eye deep into the scene.",
+    "az": "Tək atlı baxışı mənzərənin içinə aparır."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-1qpok3",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/1q/1qpok3.jpg",
+  "original": "https://w.wallhaven.cc/full/1q/wallhaven-1qpok3.jpg",
+  "width": 4096,
+  "height": 2304,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/1qpok3",
+  "from": "wallhaven",
+  "title": {
+   "en": "Long bridge to the domed city",
+   "az": "Günbəzli şəhərə uzun körpü"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "style": "romantic",
+  "id": "photo-116441285",
+  "detail": "Thomas Cole, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Thomas_Cole_-_Italian_Coast_Scene_with_Ruined_Tower_-_1838.jpg/960px-Thomas_Cole_-_Italian_Coast_Scene_with_Ruined_Tower_-_1838.jpg",
+  "width": 5103,
+  "height": 3751,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_Italian_Coast_Scene_with_Ruined_Tower_-_1838.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Ruined tower by the sea",
+   "az": "Dəniz kənarında qüllə xarabalığı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Romantic light and grand nature. Turn on the picture light.",
+    "az": "Romantik işıq və əzəmətli təbiət. Tablo işığını yandır."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "pastoral",
+  "id": "photo-51036637",
+  "detail": "August Fink, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/August_Fink_Sch%C3%A4fer_mit_seiner_Herde.jpg/960px-August_Fink_Sch%C3%A4fer_mit_seiner_Herde.jpg",
+  "width": 3943,
+  "height": 2686,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:August_Fink_Sch%C3%A4fer_mit_seiner_Herde.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Shepherd with his flock",
+   "az": "Sürüsü ilə çoban"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Calm country life: animals, meadows and soft light.",
+    "az": "Sakit kənd həyatı: heyvanlar, çəmənlər və yumşaq işıq."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-wegk1p",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/we/wegk1p.jpg",
+  "original": "https://w.wallhaven.cc/full/we/wallhaven-wegk1p.jpg",
+  "width": 4400,
+  "height": 2128,
+  "color": "#cccccc",
+  "link": "https://wallhaven.cc/w/wegk1p",
+  "from": "wallhaven",
+  "title": {
+   "en": "Castle over the wide plain",
+   "az": "Geniş düzənlik üstündə qəsr"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 180,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-qrg83r",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/qr/qrg83r.jpg",
+  "original": "https://w.wallhaven.cc/full/qr/wallhaven-qrg83r.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/qrg83r",
+  "from": "wallhaven",
+  "title": {
+   "en": "Two travellers above the valley",
+   "az": "Dərə üstündə iki səyyah"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-rrml1q",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/rr/rrml1q.jpg",
+  "original": "https://w.wallhaven.cc/full/rr/wallhaven-rrml1q.png",
+  "width": 5160,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/rrml1q",
+  "from": "wallhaven",
+  "title": {
+   "en": "Knight under a wide sky",
+   "az": "Geniş səma altında cəngavər"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 180,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "A lone rider pulls the eye deep into the scene.",
+    "az": "Tək atlı baxışı mənzərənin içinə aparır."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-gwm1dq",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/gw/gwm1dq.jpg",
+  "original": "https://w.wallhaven.cc/full/gw/wallhaven-gwm1dq.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#000000",
+  "link": "https://wallhaven.cc/w/gwm1dq",
+  "from": "wallhaven",
+  "title": {
+   "en": "Broken arches of the old kingdom",
+   "az": "Köhnə krallığın qırıq tağları"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-lmvwmy",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/lm/lmvwmy.jpg",
+  "original": "https://w.wallhaven.cc/full/lm/wallhaven-lmvwmy.jpg",
+  "width": 3840,
+  "height": 2161,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/lmvwmy",
+  "from": "wallhaven",
+  "title": {
+   "en": "Afternoon in the old countryside",
+   "az": "Köhnə kənddə günorta"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-2yvxdg",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/2y/2yvxdg.jpg",
+  "original": "https://w.wallhaven.cc/full/2y/wallhaven-2yvxdg.jpg",
+  "width": 3943,
+  "height": 2856,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/2yvxdg",
+  "from": "wallhaven",
+  "title": {
+   "en": "Castle in the rocky pass",
+   "az": "Qayalı keçiddə qəsr"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "style": "classical",
+  "id": "photo-22149624",
+  "detail": "Manner of Claude Lorrain, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Claude_-_Classical_Seaport_at_Sunset_-_Google_Art_Project.jpg/960px-Claude_-_Classical_Seaport_at_Sunset_-_Google_Art_Project.jpg",
+  "width": 5142,
+  "height": 3838,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Claude_-_Classical_Seaport_at_Sunset_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Seaport at sunset",
+   "az": "Gün batanda dəniz limanı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "An old master’s landscape: balance, trees and golden air.",
+    "az": "Köhnə ustanın mənzərəsi: tarazlıq, ağaclar və qızılı hava."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "city",
+  "id": "photo-21991145",
+  "detail": "Bernardo Bellotto, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bernardo_Bellotto_%28Italian_-_View_of_the_Grand_Canal_and_the_Dogana_-_Google_Art_Project.jpg/960px-Bernardo_Bellotto_%28Italian_-_View_of_the_Grand_Canal_and_the_Dogana_-_Google_Art_Project.jpg",
+  "width": 4352,
+  "height": 2527,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Bernardo_Bellotto_(Italian_-_View_of_the_Grand_Canal_and_the_Dogana_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Grand Canal, Venice",
+   "az": "Venesiyada Böyük kanal"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "An old European city painted window by window.",
+    "az": "Pəncərə-pəncərə çəkilmiş köhnə Avropa şəhəri."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-1qp3l9",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/1q/1qp3l9.jpg",
+  "original": "https://w.wallhaven.cc/full/1q/wallhaven-1qp3l9.jpg",
+  "width": 4000,
+  "height": 2370,
+  "color": "#663300",
+  "link": "https://wallhaven.cc/w/1qp3l9",
+  "from": "wallhaven",
+  "title": {
+   "en": "Knights on the road",
+   "az": "Yolda cəngavərlər"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Swords, banners and movement for a strong wall.",
+    "az": "Güclü divar üçün qılınclar, bayraqlar və hərəkət."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "style": "romantic",
+  "id": "photo-124839146",
+  "detail": "Ernst Rieck, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Ernst_Rieck_Schloss_Windsor_1858.jpg/960px-Ernst_Rieck_Schloss_Windsor_1858.jpg",
+  "width": 5232,
+  "height": 3668,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Ernst_Rieck_Schloss_Windsor_1858.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Windsor Castle above the river",
+   "az": "Çay üstündə Vindzor qəsri"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Romantic light and grand nature. Turn on the picture light.",
+    "az": "Romantik işıq və əzəmətli təbiət. Tablo işığını yandır."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "pastoral",
+  "id": "photo-21864133",
+  "detail": "Anton Mauve, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Anton_Mauve_-_The_Return_of_the_Flock%2C_Laren_-_Google_Art_Project.jpg/960px-Anton_Mauve_-_The_Return_of_the_Flock%2C_Laren_-_Google_Art_Project.jpg",
+  "width": 6470,
+  "height": 4001,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Anton_Mauve_-_The_Return_of_the_Flock,_Laren_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The return of the flock",
+   "az": "Sürünün qayıdışı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Calm country life: animals, meadows and soft light.",
+    "az": "Sakit kənd həyatı: heyvanlar, çəmənlər və yumşaq işıq."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-kw76dd",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/kw/kw76dd.jpg",
+  "original": "https://w.wallhaven.cc/full/kw/wallhaven-kw76dd.jpg",
+  "width": 5000,
+  "height": 2600,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/kw76dd",
+  "from": "wallhaven",
+  "title": {
+   "en": "High city above the falls",
+   "az": "Şəlalə üstündə uca şəhər"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 180,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-r7yvjj",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/r7/r7yvjj.jpg",
+  "original": "https://w.wallhaven.cc/full/r7/wallhaven-r7yvjj.jpg",
+  "width": 4000,
+  "height": 2472,
+  "color": "#663300",
+  "link": "https://wallhaven.cc/w/r7yvjj",
+  "from": "wallhaven",
+  "title": {
+   "en": "Church in autumn light",
+   "az": "Payız işığında kilsə"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-211xd9",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/21/211xd9.jpg",
+  "original": "https://w.wallhaven.cc/full/21/wallhaven-211xd9.jpg",
+  "width": 4096,
+  "height": 2617,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/211xd9",
+  "from": "wallhaven",
+  "title": {
+   "en": "Rider on a white horse in the woods",
+   "az": "Meşədə ağ atlı"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "A lone rider pulls the eye deep into the scene.",
+    "az": "Tək atlı baxışı mənzərənin içinə aparır."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-6lj8rx",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/6l/6lj8rx.jpg",
+  "original": "https://w.wallhaven.cc/full/6l/wallhaven-6lj8rx.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#000000",
+  "link": "https://wallhaven.cc/w/6lj8rx",
+  "from": "wallhaven",
+  "title": {
+   "en": "Castle under breaking clouds",
+   "az": "Yarılan buludlar altında qəsr"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Dark and mysterious. Made for the picture light.",
+    "az": "Tünd və sirli. Tablo işığı üçün yaranıb."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-vqye1p",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/vq/vqye1p.jpg",
+  "original": "https://w.wallhaven.cc/full/vq/wallhaven-vqye1p.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/vqye1p",
+  "from": "wallhaven",
+  "title": {
+   "en": "Ruins on the green hill",
+   "az": "Yaşıl təpədə xarabalıqlar"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-575d77",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/57/575d77.jpg",
+  "original": "https://w.wallhaven.cc/full/57/wallhaven-575d77.png",
+  "width": 3840,
+  "height": 2160,
+  "color": "#e7d8b1",
+  "link": "https://wallhaven.cc/w/575d77",
+  "from": "wallhaven",
+  "title": {
+   "en": "Castle above the clouds",
+   "az": "Buludlar üstündə qəsr"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "style": "romantic",
+  "id": "photo-54381138",
+  "detail": "Alfred de Breanski, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Alfred_de_Br%C3%A9anski_-_Windsor_Castle_at_sunset.jpg/960px-Alfred_de_Br%C3%A9anski_-_Windsor_Castle_at_sunset.jpg",
+  "width": 4430,
+  "height": 2860,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Alfred_de_Br%C3%A9anski_-_Windsor_Castle_at_sunset.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Windsor Castle at sunset",
+   "az": "Gün batanda Vindzor qəsri"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Romantic light and grand nature. Turn on the picture light.",
+    "az": "Romantik işıq və əzəmətli təbiət. Tablo işığını yandır."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "pastoral",
+  "id": "photo-113363714",
+  "detail": "Anton Braith, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Anton_Braith_Hirtenjunge_mit_Schafen.jpg/960px-Anton_Braith_Hirtenjunge_mit_Schafen.jpg",
+  "width": 4218,
+  "height": 2288,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Anton_Braith_Hirtenjunge_mit_Schafen.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Shepherd boy with sheep",
+   "az": "Qoyunlarla çoban oğlan"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Calm country life: animals, meadows and soft light.",
+    "az": "Sakit kənd həyatı: heyvanlar, çəmənlər və yumşaq işıq."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-2ylwl9",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/2y/2ylwl9.jpg",
+  "original": "https://w.wallhaven.cc/full/2y/wallhaven-2ylwl9.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#abbcda",
+  "link": "https://wallhaven.cc/w/2ylwl9",
+  "from": "wallhaven",
+  "title": {
+   "en": "Knight by the waterfall",
+   "az": "Şəlalə yanında cəngavər"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Swords, banners and movement for a strong wall.",
+    "az": "Güclü divar üçün qılınclar, bayraqlar və hərəkət."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "style": "classical",
+  "id": "photo-21983952",
+  "detail": "Claude Lorrain, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Claude_Gell%C3%A9e%2C_called_%22Le_Lorrain%22_-_Rape_of_Europa_-_Google_Art_Project.jpg/960px-Claude_Gell%C3%A9e%2C_called_%22Le_Lorrain%22_-_Rape_of_Europa_-_Google_Art_Project.jpg",
+  "width": 4848,
+  "height": 3554,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Claude_Gell%C3%A9e,_called_%22Le_Lorrain%22_-_Rape_of_Europa_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Bay with ships and tall trees",
+   "az": "Gəmili körfəz və uca ağaclar"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "An old master’s landscape: balance, trees and golden air.",
+    "az": "Köhnə ustanın mənzərəsi: tarazlıq, ağaclar və qızılı hava."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "city",
+  "id": "photo-21997371",
+  "detail": "Bernardo Bellotto, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bernardo_Bellotto_-_Ruins_of_the_Forum%2C_Rome_-_Google_Art_Project.jpg/960px-Bernardo_Bellotto_-_Ruins_of_the_Forum%2C_Rome_-_Google_Art_Project.jpg",
+  "width": 6105,
+  "height": 3532,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Bernardo_Bellotto_-_Ruins_of_the_Forum,_Rome_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Ruins of the Forum, Rome",
+   "az": "Romada Forum xarabalıqları"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "An old European city painted window by window.",
+    "az": "Pəncərə-pəncərə çəkilmiş köhnə Avropa şəhəri."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-jx1kry",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/jx/jx1kry.jpg",
+  "original": "https://w.wallhaven.cc/full/jx/wallhaven-jx1kry.jpg",
+  "width": 5000,
+  "height": 3000,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/jx1kry",
+  "from": "wallhaven",
+  "title": {
+   "en": "Rider at the white towers",
+   "az": "Ağ qüllələr yanında atlı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-oglly5",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/og/oglly5.jpg",
+  "original": "https://w.wallhaven.cc/full/og/wallhaven-oglly5.jpg",
+  "width": 3840,
+  "height": 2715,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/oglly5",
+  "from": "wallhaven",
+  "title": {
+   "en": "Sunny castle village",
+   "az": "Günəşli qəsr kəndi"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-vp3mo5",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/vp/vp3mo5.jpg",
+  "original": "https://w.wallhaven.cc/full/vp/wallhaven-vp3mo5.jpg",
+  "width": 5210,
+  "height": 2537,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/vp3mo5",
+  "from": "wallhaven",
+  "title": {
+   "en": "Castle rising from the fog",
+   "az": "Dumandan yüksələn qəsr"
+  },
+  "advice": {
+   "edge": "silver",
+   "width": 180,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Dark and mysterious. Made for the picture light.",
+    "az": "Tünd və sirli. Tablo işığı üçün yaranıb."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-3q7769",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/3q/3q7769.jpg",
+  "original": "https://w.wallhaven.cc/full/3q/wallhaven-3q7769.jpg",
+  "width": 3840,
+  "height": 2126,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/3q7769",
+  "from": "wallhaven",
+  "title": {
+   "en": "The knight at the crossroads",
+   "az": "Yol ayrıcında cəngavər"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A lone rider pulls the eye deep into the scene.",
+    "az": "Tək atlı baxışı mənzərənin içinə aparır."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-md2od9",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/md/md2od9.jpg",
+  "original": "https://w.wallhaven.cc/full/md/wallhaven-md2od9.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#000000",
+  "link": "https://wallhaven.cc/w/md2od9",
+  "from": "wallhaven",
+  "title": {
+   "en": "Towers in a red sunset",
+   "az": "Qırmızı qürubda qüllələr"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Dark and mysterious. Made for the picture light.",
+    "az": "Tünd və sirli. Tablo işığı üçün yaranıb."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-xe85ko",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/xe/xe85ko.jpg",
+  "original": "https://w.wallhaven.cc/full/xe/wallhaven-xe85ko.jpg",
+  "width": 3840,
+  "height": 2363,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/xe85ko",
+  "from": "wallhaven",
+  "title": {
+   "en": "Stream in the evening valley",
+   "az": "Axşam dərəsində çay"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "style": "romantic",
+  "id": "photo-21881855",
+  "detail": "Albert Bierstadt, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Albert_Bierstadt_-_Rocky_Mountain_Landscape_-_Google_Art_Project.jpg/960px-Albert_Bierstadt_-_Rocky_Mountain_Landscape_-_Google_Art_Project.jpg",
+  "width": 6079,
+  "height": 4092,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_Rocky_Mountain_Landscape_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Light over the Rocky Mountains",
+   "az": "Qayalı dağlar üstündə işıq"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Romantic light and grand nature. Turn on the picture light.",
+    "az": "Romantik işıq və əzəmətli təbiət. Tablo işığını yandır."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "pastoral",
+  "id": "photo-21794615",
+  "detail": "Jean-Baptiste Camille Corot, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Camille_Corot_-_The_Toutain_Farm_at_Honfleur_-_Google_Art_Project.jpg/960px-Camille_Corot_-_The_Toutain_Farm_at_Honfleur_-_Google_Art_Project.jpg",
+  "width": 5001,
+  "height": 3409,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Camille_Corot_-_The_Toutain_Farm_at_Honfleur_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Farm under apple trees",
+   "az": "Alma ağacları altında ferma"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Calm country life: animals, meadows and soft light.",
+    "az": "Sakit kənd həyatı: heyvanlar, çəmənlər və yumşaq işıq."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-ox5g2l",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/ox/ox5g2l.jpg",
+  "original": "https://w.wallhaven.cc/full/ox/wallhaven-ox5g2l.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/ox5g2l",
+  "from": "wallhaven",
+  "title": {
+   "en": "Castle on the lake rock",
+   "az": "Göldə qaya üstündə qəsr"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-g7wy2l",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/g7/g7wy2l.jpg",
+  "original": "https://w.wallhaven.cc/full/g7/wallhaven-g7wy2l.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/g7wy2l",
+  "from": "wallhaven",
+  "title": {
+   "en": "Riders in the blue field",
+   "az": "Mavi çöldə atlılar"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "A lone rider pulls the eye deep into the scene.",
+    "az": "Tək atlı baxışı mənzərənin içinə aparır."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "style": "classical",
+  "id": "photo-21850367",
+  "detail": "Bernardo Bellotto, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Bernardo_Bellotto_-_Architectural_Caprice_with_a_Palace_-_Google_Art_Project.jpg/960px-Bernardo_Bellotto_-_Architectural_Caprice_with_a_Palace_-_Google_Art_Project.jpg",
+  "width": 4381,
+  "height": 2589,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Bernardo_Bellotto_-_Architectural_Caprice_with_a_Palace_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Palace by the water",
+   "az": "Su kənarında saray"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "An old master’s landscape: balance, trees and golden air.",
+    "az": "Köhnə ustanın mənzərəsi: tarazlıq, ağaclar və qızılı hava."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "city",
+  "id": "photo-22491774",
+  "detail": "Bernardo Bellotto, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Bernardo_Bellotto_-_The_Piazza_della_Signoria_in_Florence_-_Google_Art_Project.jpg/960px-Bernardo_Bellotto_-_The_Piazza_della_Signoria_in_Florence_-_Google_Art_Project.jpg",
+  "width": 5807,
+  "height": 3925,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Bernardo_Bellotto_-_The_Piazza_della_Signoria_in_Florence_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Piazza della Signoria, Florence",
+   "az": "Florensiyada Sinyoriya meydanı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "An old European city painted window by window.",
+    "az": "Pəncərə-pəncərə çəkilmiş köhnə Avropa şəhəri."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-83j6q2",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/83/83j6q2.jpg",
+  "original": "https://w.wallhaven.cc/full/83/wallhaven-83j6q2.jpg",
+  "width": 4000,
+  "height": 2102,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/83j6q2",
+  "from": "wallhaven",
+  "title": {
+   "en": "Rooftops of the hill town",
+   "az": "Təpə şəhərinin damları"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 180,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-6dx3e7",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/6d/6dx3e7.jpg",
+  "original": "https://w.wallhaven.cc/full/6d/wallhaven-6dx3e7.jpg",
+  "width": 6000,
+  "height": 4000,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/6dx3e7",
+  "from": "wallhaven",
+  "title": {
+   "en": "City of waterfalls",
+   "az": "Şəlalələr şəhəri"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-0jd83q",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/0j/0jd83q.jpg",
+  "original": "https://w.wallhaven.cc/full/0j/wallhaven-0jd83q.jpg",
+  "width": 6000,
+  "height": 3000,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/0jd83q",
+  "from": "wallhaven",
+  "title": {
+   "en": "Riders on the misty plain",
+   "az": "Dumanlı düzdə atlılar"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 180,
+   "wall": "#aebcae",
+   "note": {
+    "en": "A lone rider pulls the eye deep into the scene.",
+    "az": "Tək atlı baxışı mənzərənin içinə aparır."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-2y8e8m",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/2y/2y8e8m.jpg",
+  "original": "https://w.wallhaven.cc/full/2y/wallhaven-2y8e8m.png",
+  "width": 3840,
+  "height": 2132,
+  "color": "#999999",
+  "link": "https://wallhaven.cc/w/2y8e8m",
+  "from": "wallhaven",
+  "title": {
+   "en": "Fortress in the snow",
+   "az": "Qarda qala"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-r7v3d1",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/r7/r7v3d1.jpg",
+  "original": "https://w.wallhaven.cc/full/r7/wallhaven-r7v3d1.png",
+  "width": 3840,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/r7v3d1",
+  "from": "wallhaven",
+  "title": {
+   "en": "Wooden bridge by the village",
+   "az": "Kənd yanında taxta körpü"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "style": "romantic",
+  "id": "photo-21988064",
+  "detail": "Albert Bierstadt, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Albert_Bierstadt_-_California_Spring_-_Google_Art_Project.jpg/960px-Albert_Bierstadt_-_California_Spring_-_Google_Art_Project.jpg",
+  "width": 4764,
+  "height": 3046,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_California_Spring_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Spring rain and sunlight",
+   "az": "Yaz yağışı və günəş"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Romantic light and grand nature. Turn on the picture light.",
+    "az": "Romantik işıq və əzəmətli təbiət. Tablo işığını yandır."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "pastoral",
+  "id": "photo-21938663",
+  "detail": "Anton Mauve, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Anton_Mauve_-_Woman_from_Laren_with_lamb_-_Google_Art_Project.jpg/960px-Anton_Mauve_-_Woman_from_Laren_with_lamb_-_Google_Art_Project.jpg",
+  "width": 7970,
+  "height": 5377,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Anton_Mauve_-_Woman_from_Laren_with_lamb_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Woman with a lamb",
+   "az": "Quzu ilə qadın"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Calm country life: animals, meadows and soft light.",
+    "az": "Sakit kənd həyatı: heyvanlar, çəmənlər və yumşaq işıq."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-2yy9r9",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/2y/2yy9r9.jpg",
+  "original": "https://w.wallhaven.cc/full/2y/wallhaven-2yy9r9.png",
+  "width": 3840,
+  "height": 2160,
+  "color": "#000000",
+  "link": "https://wallhaven.cc/w/2yy9r9",
+  "from": "wallhaven",
+  "title": {
+   "en": "Castle in the autumn forest",
+   "az": "Payız meşəsində qəsr"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-4o8mmp",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/4o/4o8mmp.jpg",
+  "original": "https://w.wallhaven.cc/full/4o/wallhaven-4o8mmp.jpg",
+  "width": 4993,
+  "height": 3644,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/4o8mmp",
+  "from": "wallhaven",
+  "title": {
+   "en": "Dark knight on horseback",
+   "az": "Tünd geyimli atlı cəngavər"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Swords, banners and movement for a strong wall.",
+    "az": "Güclü divar üçün qılınclar, bayraqlar və hərəkət."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-ogy32l",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/og/ogy32l.jpg",
+  "original": "https://w.wallhaven.cc/full/og/wallhaven-ogy32l.jpg",
+  "width": 3840,
+  "height": 2115,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/ogy32l",
+  "from": "wallhaven",
+  "title": {
+   "en": "Old city from above",
+   "az": "Yuxarıdan köhnə şəhər"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-gwm1d7",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/gw/gwm1d7.jpg",
+  "original": "https://w.wallhaven.cc/full/gw/wallhaven-gwm1d7.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#000000",
+  "link": "https://wallhaven.cc/w/gwm1d7",
+  "from": "wallhaven",
+  "title": {
+   "en": "Ruined cathedral in autumn",
+   "az": "Payızda kafedral xarabalığı"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "style": "classical",
+  "id": "photo-22141416",
+  "detail": "Jean-Baptiste Camille Corot, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Jean-Baptiste-Camille_Corot_-_Forest_of_Fontainebleau_-_Google_Art_Project.jpg/960px-Jean-Baptiste-Camille_Corot_-_Forest_of_Fontainebleau_-_Google_Art_Project.jpg",
+  "width": 4975,
+  "height": 3456,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste-Camille_Corot_-_Forest_of_Fontainebleau_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Oaks of Fontainebleau",
+   "az": "Fonteneblo palıdları"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "An old master’s landscape: balance, trees and golden air.",
+    "az": "Köhnə ustanın mənzərəsi: tarazlıq, ağaclar və qızılı hava."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "city",
+  "id": "photo-54727089",
+  "detail": "Bernardo Bellotto, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Bernardo_Bellotto_-_View_of_Warsaw_from_the_Royal_Castle_-_Google_Art_Project.jpg/960px-Bernardo_Bellotto_-_View_of_Warsaw_from_the_Royal_Castle_-_Google_Art_Project.jpg",
+  "width": 19382,
+  "height": 11838,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Bernardo_Bellotto_-_View_of_Warsaw_from_the_Royal_Castle_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Warsaw from the Royal Castle",
+   "az": "Kral qəsrindən Varşava"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "An old European city painted window by window.",
+    "az": "Pəncərə-pəncərə çəkilmiş köhnə Avropa şəhəri."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-wq97vq",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/wq/wq97vq.jpg",
+  "original": "https://w.wallhaven.cc/full/wq/wallhaven-wq97vq.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/wq97vq",
+  "from": "wallhaven",
+  "title": {
+   "en": "Castle in moonlit mist",
+   "az": "Aylı dumanda qəsr"
+  },
+  "advice": {
+   "edge": "silver",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Dark and mysterious. Made for the picture light.",
+    "az": "Tünd və sirli. Tablo işığı üçün yaranıb."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "style": "romantic",
+  "id": "photo-21983755",
+  "detail": "Albert Bierstadt, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Albert_Bierstadt_-_Valley_of_the_Yosemite_-_Google_Art_Project.jpg/960px-Albert_Bierstadt_-_Valley_of_the_Yosemite_-_Google_Art_Project.jpg",
+  "width": 6301,
+  "height": 3898,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_Valley_of_the_Yosemite_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Golden Yosemite valley",
+   "az": "Qızılı Yosemiti dərəsi"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Romantic light and grand nature. Turn on the picture light.",
+    "az": "Romantik işıq və əzəmətli təbiət. Tablo işığını yandır."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "pastoral",
+  "id": "photo-45060982",
+  "detail": "Hans Peter Feddersen, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/1874_Feddersen_Polnisches_Dorf_anagoria.JPG/960px-1874_Feddersen_Polnisches_Dorf_anagoria.JPG",
+  "width": 4752,
+  "height": 3168,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:1874_Feddersen_Polnisches_Dorf_anagoria.JPG",
+  "from": "commons",
+  "title": {
+   "en": "Old village road",
+   "az": "Köhnə kənd yolu"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Calm country life: animals, meadows and soft light.",
+    "az": "Sakit kənd həyatı: heyvanlar, çəmənlər və yumşaq işıq."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-kwoq2m",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/kw/kwoq2m.jpg",
+  "original": "https://w.wallhaven.cc/full/kw/wallhaven-kwoq2m.jpg",
+  "width": 5120,
+  "height": 2160,
+  "color": "#000000",
+  "link": "https://wallhaven.cc/w/kwoq2m",
+  "from": "wallhaven",
+  "title": {
+   "en": "Rider by the wide falls",
+   "az": "Enli şəlalə yanında atlı"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 180,
+   "wall": "#aebcae",
+   "note": {
+    "en": "A lone rider pulls the eye deep into the scene.",
+    "az": "Tək atlı baxışı mənzərənin içinə aparır."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-mldm71",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/ml/mldm71.jpg",
+  "original": "https://w.wallhaven.cc/full/ml/wallhaven-mldm71.jpg",
+  "width": 7105,
+  "height": 3011,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/mldm71",
+  "from": "wallhaven",
+  "title": {
+   "en": "Travellers and the white castle",
+   "az": "Səyyahlar və ağ qəsr"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 180,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-4589l9",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/45/4589l9.jpg",
+  "original": "https://w.wallhaven.cc/full/45/wallhaven-4589l9.jpg",
+  "width": 5265,
+  "height": 2636,
+  "color": "#000000",
+  "link": "https://wallhaven.cc/w/4589l9",
+  "from": "wallhaven",
+  "title": {
+   "en": "Castle on the sea cliff",
+   "az": "Dəniz qayasında qəsr"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 180,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-6dr9ew",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/6d/6dr9ew.jpg",
+  "original": "https://w.wallhaven.cc/full/6d/wallhaven-6dr9ew.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#999999",
+  "link": "https://wallhaven.cc/w/6dr9ew",
+  "from": "wallhaven",
+  "title": {
+   "en": "Rider in the snow",
+   "az": "Qarda atlı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "A lone rider pulls the eye deep into the scene.",
+    "az": "Tək atlı baxışı mənzərənin içinə aparır."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-9de2qk",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/9d/9de2qk.jpg",
+  "original": "https://w.wallhaven.cc/full/9d/wallhaven-9de2qk.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/9de2qk",
+  "from": "wallhaven",
+  "title": {
+   "en": "Golden castle by the water",
+   "az": "Su kənarında qızılı qəsr"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-d8xk9g",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/d8/d8xk9g.jpg",
+  "original": "https://w.wallhaven.cc/full/d8/wallhaven-d8xk9g.png",
+  "width": 3840,
+  "height": 2344,
+  "color": "#999999",
+  "link": "https://wallhaven.cc/w/d8xk9g",
+  "from": "wallhaven",
+  "title": {
+   "en": "Old town in the snow",
+   "az": "Qarda köhnə şəhər"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "style": "classical",
+  "id": "photo-21894914",
+  "detail": "Thomas Cole, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Thomas_Cole_-_Dream_of_Arcadia_-_Google_Art_Project.jpg/960px-Thomas_Cole_-_Dream_of_Arcadia_-_Google_Art_Project.jpg",
+  "width": 5797,
+  "height": 3551,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_Dream_of_Arcadia_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Dream of Arcadia",
+   "az": "Arkadiya xəyalı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "An old master’s landscape: balance, trees and golden air.",
+    "az": "Köhnə ustanın mənzərəsi: tarazlıq, ağaclar və qızılı hava."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "city",
+  "id": "photo-156998006",
+  "detail": "Adrianus Eversen, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Adrianus_Eversen_Winterliches_Dorf.jpg/960px-Adrianus_Eversen_Winterliches_Dorf.jpg",
+  "width": 4420,
+  "height": 3597,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Adrianus_Eversen_Winterliches_Dorf.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Winter street in a Dutch village",
+   "az": "Holland kəndində qış küçəsi"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "An old European city painted window by window.",
+    "az": "Pəncərə-pəncərə çəkilmiş köhnə Avropa şəhəri."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-8o3o3k",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/8o/8o3o3k.jpg",
+  "original": "https://w.wallhaven.cc/full/8o/wallhaven-8o3o3k.jpg",
+  "width": 3840,
+  "height": 2112,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/8o3o3k",
+  "from": "wallhaven",
+  "title": {
+   "en": "Port city in the mountains",
+   "az": "Dağlar arasında liman şəhəri"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "main",
+  "style": "romantic",
+  "id": "photo-68884245",
+  "detail": "Thomas Cole, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Thomas_Cole_-_The_Hunter%27s_Return_%281845%29.jpg/960px-Thomas_Cole_-_The_Hunter%27s_Return_%281845%29.jpg",
+  "width": 11624,
+  "height": 7568,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_The_Hunter%27s_Return_(1845).jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Hunter’s Return",
+   "az": "Ovçunun qayıdışı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Romantic light and grand nature. Turn on the picture light.",
+    "az": "Romantik işıq və əzəmətli təbiət. Tablo işığını yandır."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "style": "pastoral",
+  "id": "photo-113441132",
+  "detail": "Adolf Kaufmann, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Adolf_Kaufmann_Enten_am_Dorfteich.jpg/960px-Adolf_Kaufmann_Enten_am_Dorfteich.jpg",
+  "width": 4174,
+  "height": 3225,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Adolf_Kaufmann_Enten_am_Dorfteich.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Village pond",
+   "az": "Kənd gölməçəsi"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Calm country life: animals, meadows and soft light.",
+    "az": "Sakit kənd həyatı: heyvanlar, çəmənlər və yumşaq işıq."
+   }
+  }
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-jellyw",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/je/jellyw.jpg",
+  "original": "https://w.wallhaven.cc/full/je/wallhaven-jellyw.jpg",
+  "width": 4000,
+  "height": 2919,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/jellyw",
+  "from": "wallhaven",
+  "title": {
+   "en": "The knight and the lady",
+   "az": "Cəngavər və xanım"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Swords, banners and movement for a strong wall.",
+    "az": "Güclü divar üçün qılınclar, bayraqlar və hərəkət."
+   }
+  },
+  "style": "knights"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-exd1kw",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/ex/exd1kw.jpg",
+  "original": "https://w.wallhaven.cc/full/ex/wallhaven-exd1kw.jpg",
+  "width": 3840,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/exd1kw",
+  "from": "wallhaven",
+  "title": {
+   "en": "Farm at sunrise",
+   "az": "Gün doğanda ferma"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Quiet life in an old world, warm and full of detail.",
+    "az": "Köhnə dünyada sakit həyat, isti və detalla dolu."
+   }
+  },
+  "style": "medieval"
+ },
+ {
+  "group": "main",
+  "id": "wallhaven-qddje7",
+  "detail": "Wallhaven",
+  "image": "https://th.wallhaven.cc/orig/qd/qddje7.jpg",
+  "original": "https://w.wallhaven.cc/full/qd/wallhaven-qddje7.png",
+  "width": 3840,
+  "height": 2160,
+  "color": "#424153",
+  "link": "https://wallhaven.cc/w/qddje7",
+  "from": "wallhaven",
+  "title": {
+   "en": "City on the cliffs",
+   "az": "Qayalar üstündə şəhər"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "A legendary place you can walk into every evening.",
+    "az": "Hər axşam içinə girə biləcəyin əfsanəvi yer."
+   }
+  },
+  "style": "epic"
+ },
+ {
+  "group": "home",
+  "id": "unsplash--naFVsXYuTg",
+  "detail": "",
+  "credit": {
+   "name": "Kevin McMahon",
+   "link": "https://unsplash.com/@kevinpmcmahon?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1586712794363-4b4b2b11faa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw5fHxSYXZlbGxvJTIwdmlsbGF8ZW58MXwwfHx8MTc5ODE3ODEzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 5800,
+  "height": 3867,
+  "color": "#0ca6c0",
+  "link": "https://unsplash.com/photos/green-tree-near-body-of-water-during-daytime--naFVsXYuTg?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/-naFVsXYuTg/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw5fHxSYXZlbGxvJTIwdmlsbGF8ZW58MXwwfHx8MTc5ODE3ODEzNXww",
+  "from": "unsplash",
+  "title": {
+   "en": "Umbrella pine above the sea, Ravello",
+   "az": "Ravello, dəniz üstündə şam"
+  },
+  "advice": {
+   "edge": "white",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "One tree against endless turquoise. The eye rests the moment you walk in.",
+    "az": "Sonsuz firuzəyi önündə bir ağac. İçəri girən kimi göz dincəlir."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-gzKf0_sVTxc",
+  "detail": "",
+  "credit": {
+   "name": "Yianni Mathioudakis",
+   "link": "https://unsplash.com/@yiannifive?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1654011905292-c342dd9fc433?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyfHxMYWtlJTIwQ29tb3xlbnwxfDB8fHwxNzk4MTc4MTM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 7008,
+  "height": 4672,
+  "color": "#594026",
+  "link": "https://unsplash.com/photos/potted-cacti-on-lake-como-balcony-gzKf0_sVTxc?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/gzKf0_sVTxc/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyfHxMYWtlJTIwQ29tb3xlbnwxfDB8fHwxNzk4MTc4MTM1fDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Arches above Lake Como",
+   "az": "Komo gölünə açılan tağlar"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Works like a real balcony: the wall seems to open onto the lake.",
+    "az": "Əsl eyvan kimi işləyir: divar sanki gölə açılır."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-PkWac9CLWVA",
+  "detail": "",
+  "credit": {
+   "name": "Sebastian Leonhardt",
+   "link": "https://unsplash.com/@icarium_imagery?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1583844056361-4418a8f2a985?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyfHxBbWFsZmklMjBjb2FzdHxlbnwxfDB8fHwxNzk4MTc4MTM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6250,
+  "height": 4176,
+  "color": "#262626",
+  "link": "https://unsplash.com/photos/positano-village-on-amalfi-coast-PkWac9CLWVA?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/PkWac9CLWVA/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyfHxBbWFsZmklMjBjb2FzdHxlbnwxfDB8fHwxNzk4MTc4MTM1fDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Positano at dusk",
+   "az": "Axşam çağı Positano"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Warm windows on a violet evening, the feeling of coming home.",
+    "az": "Bənövşəyi axşamda isti pəncərələr, evə çatmaq hissi."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-2ASsrJ7ezyA",
+  "detail": "",
+  "credit": {
+   "name": "Evan Verni",
+   "link": "https://unsplash.com/@evanv?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1589340819076-7d3490f70ca1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwzfHxWYXJlbm5hJTIwTGFrZSUyMENvbW98ZW58MXwwfHx8MTc5ODE3ODEzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4608,
+  "height": 3456,
+  "color": "#8cc0f3",
+  "link": "https://unsplash.com/photos/white-and-brown-concrete-houses-near-body-of-water-during-daytime-2ASsrJ7ezyA?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/2ASsrJ7ezyA/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwzfHxWYXJlbm5hJTIwTGFrZSUyMENvbW98ZW58MXwwfHx8MTc5ODE3ODEzNXww",
+  "from": "unsplash",
+  "title": {
+   "en": "Flowers in Varenna",
+   "az": "Varennada güllər"
+  },
+  "advice": {
+   "edge": "white",
+   "width": 130,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Fresh flowers and a sailboat, cheerful all year.",
+    "az": "Təzə güllər və yelkənli qayıq, il boyu sevinc."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-i3eQftGYEWM",
+  "detail": "",
+  "credit": {
+   "name": "Léa",
+   "link": "https://unsplash.com/@leachmar?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1584992007191-540ee94cc2b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw1fHxQb3NpdGFub3xlbnwxfDB8fHwxNzk4MTc4MTM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4032,
+  "height": 3021,
+  "color": "#73a6f3",
+  "link": "https://unsplash.com/photos/city-near-body-of-water-during-daytime-i3eQftGYEWM?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/i3eQftGYEWM/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw1fHxQb3NpdGFub3xlbnwxfDB8fHwxNzk4MTc4MTM1fDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Bougainvillea over Positano",
+   "az": "Positano üstündə buqenvilliya"
+  },
+  "advice": {
+   "edge": "white",
+   "width": 130,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Bright pink wakes up a neutral living room.",
+    "az": "Parlaq çəhrayı neytral qonaq otağını canlandırır."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-ZAPIBe5pbx0",
+  "detail": "",
+  "credit": {
+   "name": "Lewis J Goetz",
+   "link": "https://unsplash.com/@lgoetz?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1586974726316-c6302de6a160?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxWYXJlbm5hJTIwTGFrZSUyMENvbW98ZW58MXwwfHx8MTc5ODE3ODEzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 3842,
+  "height": 2552,
+  "color": "#0c8cc0",
+  "link": "https://unsplash.com/photos/white-concrete-building-near-body-of-water-during-daytime-ZAPIBe5pbx0?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/ZAPIBe5pbx0/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxWYXJlbm5hJTIwTGFrZSUyMENvbW98ZW58MXwwfHx8MTc5ODE3ODEzNXww",
+  "from": "unsplash",
+  "title": {
+   "en": "Golden villa on Lake Como",
+   "az": "Komo sahilində qızılı villa"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Honey light on still water, made for a gold frame.",
+    "az": "Sakit suda bal rəngli işıq, qızıl çərçivə üçün yaranıb."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-cQsKsrRrMZ0",
+  "detail": "",
+  "credit": {
+   "name": "Lynn Van den Broeck",
+   "link": "https://unsplash.com/@lynnvdbr?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1612277262334-257287134cc4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw0fHxSYXZlbGxvJTIwdmlsbGF8ZW58MXwwfHx8MTc5ODE3ODEzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4288,
+  "height": 2848,
+  "color": "#73a6d9",
+  "link": "https://unsplash.com/photos/brown-concrete-building-near-body-of-water-during-daytime-cQsKsrRrMZ0?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/cQsKsrRrMZ0/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw0fHxSYXZlbGxvJTIwdmlsbGF8ZW58MXwwfHx8MTc5ODE3ODEzNXww",
+  "from": "unsplash",
+  "title": {
+   "en": "Twin domes of Ravello",
+   "az": "Ravellonun qoşa günbəzi"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 140,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "The classic Amalfi view, deep and airy.",
+    "az": "Klassik Amalfi mənzərəsi, dərin və havadar."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-IilYfjhavow",
+  "detail": "",
+  "credit": {
+   "name": "Julia Solonina",
+   "link": "https://unsplash.com/@julie_soul?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1582150050076-52baeeba4a74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw1fHxWYXJlbm5hJTIwTGFrZSUyMENvbW98ZW58MXwwfHx8MTc5ODE3ODEzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6000,
+  "height": 4000,
+  "color": "#262626",
+  "link": "https://unsplash.com/photos/city-buildings-near-body-of-water-during-daytime-IilYfjhavow?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/IilYfjhavow/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw1fHxWYXJlbm5hJTIwTGFrZSUyMENvbW98ZW58MXwwfHx8MTc5ODE3ODEzNXww",
+  "from": "unsplash",
+  "title": {
+   "en": "Varenna after sunset",
+   "az": "Gün batandan sonra Varenna"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Plum sky and lamplit houses. Turn on the picture light in the evening.",
+    "az": "Gavalı rəngli səma və işıqlı evlər. Axşam tablo işığını yandır."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-5dTUgAvdIuU",
+  "detail": "",
+  "credit": {
+   "name": "Dimitry B",
+   "link": "https://unsplash.com/@dimitry_b?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1601445862636-aa4cae12f5c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw0fHxBbWFsZmklMjBjb2FzdHxlbnwxfDB8fHwxNzk4MTc4MTM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4032,
+  "height": 3024,
+  "color": "#262626",
+  "link": "https://unsplash.com/photos/aerial-view-of-city-buildings-near-body-of-water-during-daytime-5dTUgAvdIuU?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/5dTUgAvdIuU/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw0fHxBbWFsZmklMjBjb2FzdHxlbnwxfDB8fHwxNzk4MTc4MTM1fDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Pink evening in Positano",
+   "az": "Positanoda çəhrayı axşam"
+  },
+  "advice": {
+   "edge": "white",
+   "width": 140,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Soft peach tones, gentle enough for a bedroom.",
+    "az": "Yumşaq şaftalı tonları, yataq otağına da yaraşır."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-y0l2jYT3KOE",
+  "detail": "",
+  "credit": {
+   "name": "Lewis J Goetz",
+   "link": "https://unsplash.com/@lgoetz?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1586975303199-8c54f3ee97f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw1fHxCZWxsYWdpbyUyMExha2UlMjBDb21vfGVufDF8MHx8fDE3OTgxNzgxMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 3681,
+  "height": 2445,
+  "color": "#408cc0",
+  "link": "https://unsplash.com/photos/white-and-brown-concrete-building-near-body-of-water-under-blue-sky-during-daytime-y0l2jYT3KOE?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/y0l2jYT3KOE/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw1fHxCZWxsYWdpbyUyMExha2UlMjBDb21vfGVufDF8MHx8fDE3OTgxNzgxMzV8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "Bellagio across the water",
+   "az": "Suyun o tayından Bellaco"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 160,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "A long calm horizon that suits the space above a sofa.",
+    "az": "Uzun sakit üfüq, divanın üstünə yaraşır."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-9HTUsgGwa8o",
+  "detail": "",
+  "credit": {
+   "name": "Mick Kirchman",
+   "link": "https://unsplash.com/@mickkirch?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1793303135513-70a117c46044?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxMXx8UmF2ZWxsbyUyMHZpbGxhfGVufDF8MHx8fDE3OTgxNzgxMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6000,
+  "height": 4000,
+  "color": "#d9f3f3",
+  "link": "https://unsplash.com/photos/red-flowers-on-amalfi-coast-terrace-9HTUsgGwa8o?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/9HTUsgGwa8o/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxMXx8UmF2ZWxsbyUyMHZpbGxhfGVufDF8MHx8fDE3OTgxNzgxMzV8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "Terrace with red flowers",
+   "az": "Qırmızı güllü terras"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 140,
+   "wall": "#aebcae",
+   "note": {
+    "en": "A sunny terrace on the wall, even in winter.",
+    "az": "Qışda belə divarında günəşli terras."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-cvJKyDSzVT0",
+  "detail": "",
+  "credit": {
+   "name": "Jesper Brouwers",
+   "link": "https://unsplash.com/@jesperados?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1606745463199-d7623eee5f8a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw2fHxWYXJlbm5hJTIwTGFrZSUyMENvbW98ZW58MXwwfHx8MTc5ODE3ODEzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6000,
+  "height": 4000,
+  "color": "#40738c",
+  "link": "https://unsplash.com/photos/white-and-brown-concrete-building-near-body-of-water-under-blue-sky-during-daytime-cvJKyDSzVT0?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/cvJKyDSzVT0/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw2fHxWYXJlbm5hJTIwTGFrZSUyMENvbW98ZW58MXwwfHx8MTc5ODE3ODEzNXww",
+  "from": "unsplash",
+  "title": {
+   "en": "Pink blossom by Lake Como",
+   "az": "Komo sahilində çəhrayı çiçək"
+  },
+  "advice": {
+   "edge": "silver",
+   "width": 140,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Pink against blue mountains, light and romantic.",
+    "az": "Mavi dağlar önündə çəhrayı, yüngül və romantik."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-3St9AvP0kbo",
+  "detail": "",
+  "credit": {
+   "name": "Bennett",
+   "link": "https://unsplash.com/@bennett29429?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1790255635307-f5da3b173e51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw2fHxBbWFsZmklMjB0b3duJTIwc2VhJTIwc3Vuc2V0fGVufDF8MHx8fDE3OTgxNzgxMzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 5716,
+  "height": 3811,
+  "color": "#262626",
+  "link": "https://unsplash.com/photos/cliffside-buildings-in-atrani-italy-3St9AvP0kbo?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/3St9AvP0kbo/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw2fHxBbWFsZmklMjB0b3duJTIwc2VhJTIwc3Vuc2V0fGVufDF8MHx8fDE3OTgxNzgxMzZ8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "Village above the cove",
+   "az": "Körfəz üstündə kənd"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Orange roofs and teal water pair with warm cushions.",
+    "az": "Narıncı damlar və firuzəyi su isti yastıqlarla uyğunlaşır."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-K7HkxnJbWok",
+  "detail": "",
+  "credit": {
+   "name": "Chris Boland",
+   "link": "https://unsplash.com/@londonweddingphotographer?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1734173071981-b16ee4f9867f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxWaWxsYSUyMEJhbGJpYW5lbGxvfGVufDF8MHx8fDE3OTgxNzgxMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 8477,
+  "height": 5651,
+  "color": "#0c260c",
+  "link": "https://unsplash.com/photos/a-view-of-a-courtyard-through-an-archway-K7HkxnJbWok?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/K7HkxnJbWok/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxWaWxsYSUyMEJhbGJpYW5lbGxvfGVufDF8MHx8fDE3OTgxNzgxMzV8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "Garden arches at Villa Balbianello",
+   "az": "Balbianello villasının bağ tağları"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 140,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Ivy columns lead the eye outside and add depth.",
+    "az": "Sarmaşıqlı sütunlar baxışı bayıra aparır, dərinlik verir."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-8B8CkTxowmQ",
+  "detail": "",
+  "credit": {
+   "name": "Khachik Simonian",
+   "link": "https://unsplash.com/@khachiksimonian?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1793032951507-8a100816e655?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxBbWFsZmklMjB0b3duJTIwc2VhJTIwc3Vuc2V0fGVufDF8MHx8fDE3OTgxNzgxMzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 5472,
+  "height": 3648,
+  "color": "#8c8c8c",
+  "link": "https://unsplash.com/photos/positano-town-on-amalfi-coast-8B8CkTxowmQ?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/8B8CkTxowmQ/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxBbWFsZmklMjB0b3duJTIwc2VhJTIwc3Vuc2V0fGVufDF8MHx8fDE3OTgxNzgxMzZ8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "Sun through the clouds, Positano",
+   "az": "Positano, buludlar arasından günəş"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "A dramatic ray of sun for a dark feature wall.",
+    "az": "Tünd əsas divar üçün təsirli günəş şüası."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-Oo_GSNAtF20",
+  "detail": "",
+  "credit": {
+   "name": "Stefano Bucciarelli",
+   "link": "https://unsplash.com/@stbuccia?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1597682496035-b04f723202a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyfHxWaWxsYSUyMEJhbGJpYW5lbGxvfGVufDF8MHx8fDE3OTgxNzgxMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 5790,
+  "height": 3865,
+  "color": "#c0d9f3",
+  "link": "https://unsplash.com/photos/white-concrete-building-near-body-of-water-during-daytime-Oo_GSNAtF20?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/Oo_GSNAtF20/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyfHxWaWxsYSUyMEJhbGJpYW5lbGxvfGVufDF8MHx8fDE3OTgxNzgxMzV8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "Villa Balbianello from the lake",
+   "az": "Göldən Balbianello villası"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#aebcae",
+   "note": {
+    "en": "An elegant villa in soft afternoon colours.",
+    "az": "Yumşaq günorta rənglərində zərif villa."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-3TzHmifXX5k",
+  "detail": "",
+  "credit": {
+   "name": "Letizia Agosta",
+   "link": "https://unsplash.com/@adnonda?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1568282167464-cb0d811b05c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyfHxQb3NpdGFub3xlbnwxfDB8fHwxNzk4MTc4MTM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6000,
+  "height": 4000,
+  "color": "#a6d9d9",
+  "link": "https://unsplash.com/photos/village-near-the-ocean-3TzHmifXX5k?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/3TzHmifXX5k/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyfHxQb3NpdGFub3xlbnwxfDB8fHwxNzk4MTc4MTM1fDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Pastel Positano",
+   "az": "Pastel Positano"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 140,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Faded sea green and cream, easy to live with.",
+    "az": "Solğun dəniz yaşılı və krem, gözü yormur."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-8gO80kMf0kg",
+  "detail": "",
+  "credit": {
+   "name": "Miriana Dorobanțu",
+   "link": "https://unsplash.com/@mirianaa_?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1683623210055-b76c134c21bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw3fHxWYXJlbm5hJTIwTGFrZSUyMENvbW98ZW58MXwwfHx8MTc5ODE3ODEzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 5068,
+  "height": 3379,
+  "color": "#a6c0d9",
+  "link": "https://unsplash.com/photos/a-scenic-view-of-a-town-on-a-lake-with-mountains-in-the-background-8gO80kMf0kg?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/8gO80kMf0kg/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw3fHxWYXJlbm5hJTIwTGFrZSUyMENvbW98ZW58MXwwfHx8MTc5ODE3ODEzNXww",
+  "from": "unsplash",
+  "title": {
+   "en": "Turquoise Lake Como",
+   "az": "Firuzəyi Komo gölü"
+  },
+  "advice": {
+   "edge": "silver",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Cool mountains make a warm room feel fresh.",
+    "az": "Sərin dağlar isti otağa təravət verir."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-SZyU8dAzw8Y",
+  "detail": "",
+  "credit": {
+   "name": "Jānis Beitiņš",
+   "link": "https://unsplash.com/@jbeitins?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1609186796344-b9222f036f84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw1fHxBbWFsZmklMjBjb2FzdHxlbnwxfDB8fHwxNzk4MTc4MTM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4592,
+  "height": 3448,
+  "color": "#c0d9f3",
+  "link": "https://unsplash.com/photos/aerial-view-of-city-buildings-near-body-of-water-during-daytime-SZyU8dAzw8Y?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/SZyU8dAzw8Y/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw1fHxBbWFsZmklMjBjb2FzdHxlbnwxfDB8fHwxNzk4MTc4MTM1fDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Church dome and blue bay",
+   "az": "Kilsə günbəzi və mavi körfəz"
+  },
+  "advice": {
+   "edge": "white",
+   "width": 130,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "The tiled dome leads down to the boats. New details every day.",
+    "az": "Kaşılı günbəz qayıqlara aparır. Hər gün yeni detal görürsən."
+   }
+  }
+ },
+ {
+  "group": "home",
+  "id": "unsplash-0PoiETIWY6k",
+  "detail": "",
+  "credit": {
+   "name": "Fabio Tura",
+   "link": "https://unsplash.com/@tfabb?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1574509412912-6676aedfc8dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw4fHxCZWxsYWdpbyUyMExha2UlMjBDb21vfGVufDF8MHx8fDE3OTgxNzgxMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 3390,
+  "height": 2542,
+  "color": "#f3f3f3",
+  "link": "https://unsplash.com/photos/pink-houses-0PoiETIWY6k?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/0PoiETIWY6k/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw4fHxCZWxsYWdpbyUyMExha2UlMjBDb21vfGVufDF8MHx8fDE3OTgxNzgxMzV8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "Pink street by the lake",
+   "az": "Göl kənarında çəhrayı küçə"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 100,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Small and charming for a hallway or a reading corner.",
+    "az": "Dəhliz və ya oxu guşəsi üçün kiçik və cazibəli."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-40030937",
+  "detail": "Unknown author Unknown author, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Ave_Caesar_Morituri_te_Salutant_%28G%C3%A9r%C3%B4me%29_01.jpg/960px-Ave_Caesar_Morituri_te_Salutant_%28G%C3%A9r%C3%B4me%29_01.jpg",
+  "width": 3000,
+  "height": 1881,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Ave_Caesar_Morituri_te_Salutant_(G%C3%A9r%C3%B4me)_01.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Hail Caesar! We who are about to die",
+   "az": "Salam, Sezar! Ölümə gedənlər"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 160,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Gladiators salute the emperor in a sunlit arena.",
+    "az": "Gladiatorlar günəşli arenada imperatoru salamlayır."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-tn2rBnvIl9I",
+  "detail": "",
+  "credit": {
+   "name": "Rachel Davis",
+   "link": "https://unsplash.com/@rmaedavis?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1449452198679-05c7fd30f416?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxOZXVzY2h3YW5zdGVpbiUyMGNhc3RsZXxlbnwxfDB8fHwxNzk4MTc4MjMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4496,
+  "height": 3000,
+  "color": "#262626",
+  "link": "https://unsplash.com/photos/white-concrete-castle-in-green-field-tn2rBnvIl9I?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/tn2rBnvIl9I/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxOZXVzY2h3YW5zdGVpbiUyMGNhc3RsZXxlbnwxfDB8fHwxNzk4MTc4MjMyfDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Neuschwanstein Castle",
+   "az": "Noyşvanşteyn qəsri"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "A fairy-tale castle above the forest.",
+    "az": "Meşə üstündə nağıl qəsri."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-I74RH4XeHlA",
+  "detail": "",
+  "credit": {
+   "name": "Gaurav D Lathiya",
+   "link": "https://unsplash.com/@gaurav_81?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1560157368-946d9c8f7cb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyN3x8UHlyYW1pZHMlMjBvZiUyMEdpemF8ZW58MXwwfHx8MTc5ODE3ODYxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 7087,
+  "height": 4724,
+  "color": "#c08c59",
+  "link": "https://unsplash.com/photos/beige-pyramid-I74RH4XeHlA?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/I74RH4XeHlA/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyN3x8UHlyYW1pZHMlMjBvZiUyMEdpemF8ZW58MXwwfHx8MTc5ODE3ODYxOHww",
+  "from": "unsplash",
+  "title": {
+   "en": "Pyramids in a sandstorm",
+   "az": "Qum fırtınasında piramidalar"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#a9695a",
+   "note": {
+    "en": "Golden dust over the oldest kingdom.",
+    "az": "Ən qədim krallığın üstündə qızılı toz."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-12278",
+  "detail": "Jean-Léon Gérôme, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Jean-Leon_Gerome_Pollice_Verso.jpg/960px-Jean-Leon_Gerome_Pollice_Verso.jpg",
+  "width": 2425,
+  "height": 1630,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Jean-Leon_Gerome_Pollice_Verso.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Pollice Verso",
+   "az": "Pollice Verso (gladiator)"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "The gladiator waits for the verdict. The painting that inspired the film Gladiator.",
+    "az": "Gladiator hökmü gözləyir. “Qladiator” filminə ilham verən tablo."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-nE2gf1scItI",
+  "detail": "",
+  "credit": {
+   "name": "Martin Jernberg",
+   "link": "https://unsplash.com/@martinjernberg?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1496372412473-e8548ffd82bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwzMHx8VGFqJTIwTWFoYWx8ZW58MXwwfHx8MTc5ODE3ODIzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 3771,
+  "height": 2157,
+  "color": "#260c0c",
+  "link": "https://unsplash.com/photos/victoria-memorial-in-kolkata-at-dusk-nE2gf1scItI?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/nE2gf1scItI/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwzMHx8VGFqJTIwTWFoYWx8ZW58MXwwfHx8MTc5ODE3ODIzMnww",
+  "from": "unsplash",
+  "title": {
+   "en": "Victoria Memorial at sunset, Kolkata",
+   "az": "Gün batanda Viktoriya memorialı, Kəlkətə"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "One pink sky, mirrored in the water.",
+    "az": "Suda əks olunan çəhrayı səma."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-CJ4mbwSK3EY",
+  "detail": "",
+  "credit": {
+   "name": "Leonardo Ramos",
+   "link": "https://unsplash.com/@leonardoeron?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1539650116574-8efeb43e2750?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxNXx8UHlyYW1pZHMlMjBvZiUyMEdpemF8ZW58MXwwfHx8MTc5ODE3ODYxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 8192,
+  "height": 5467,
+  "color": "#d9d9d9",
+  "link": "https://unsplash.com/photos/pyramid-of-giza-CJ4mbwSK3EY?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/CJ4mbwSK3EY/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxNXx8UHlyYW1pZHMlMjBvZiUyMEdpemF8ZW58MXwwfHx8MTc5ODE3ODYxOHww",
+  "from": "unsplash",
+  "title": {
+   "en": "Pyramids of Giza at pink dawn",
+   "az": "Çəhrayı sübhdə Giza piramidaları"
+  },
+  "advice": {
+   "edge": "white",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Three quiet shapes, soft colours.",
+    "az": "Üç sakit forma, yumşaq rənglər."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-183056377",
+  "detail": "Lionel Royer, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg/960px-Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg",
+  "width": 2204,
+  "height": 1469,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Vercingetorix before Caesar",
+   "az": "Versinqetoriks Sezarın önündə"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Caesar in red on his seat: strong colour for a feature wall.",
+    "az": "Sezar qırmızı geyimdə taxtında: əsas divar üçün güclü rəng."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-_WuPjE-MPHo",
+  "detail": "",
+  "credit": {
+   "name": "Julian Yu",
+   "link": "https://unsplash.com/@littlej1428?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw2fHxUYWolMjBNYWhhbHxlbnwxfDB8fHwxNzk4MTc4MjMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 7442,
+  "height": 4961,
+  "color": "#d9d9f3",
+  "link": "https://unsplash.com/photos/photo-of-taj-mahal-_WuPjE-MPHo?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/_WuPjE-MPHo/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw2fHxUYWolMjBNYWhhbHxlbnwxfDB8fHwxNzk4MTc4MjMyfDA",
+  "from": "unsplash",
+  "title": {
+   "en": "The Taj Mahal at dawn",
+   "az": "Sübh çağı Tac Mahal"
+  },
+  "advice": {
+   "edge": "silver",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Perfect symmetry brings order to a busy room.",
+    "az": "Tam simmetriya dolu otağa nizam gətirir."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-Yui3DZiX7yM",
+  "detail": "",
+  "credit": {
+   "name": "Dorian Mongel",
+   "link": "https://unsplash.com/@_dorian_?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1526816229784-65d5d54ac8bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxDaGFtYm9yZCUyMGNhc3RsZXxlbnwxfDB8fHwxNzk4MTc4NjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6585,
+  "height": 4390,
+  "color": "#d9d9d9",
+  "link": "https://unsplash.com/photos/landscape-photo-of-white-and-brown-castle-Yui3DZiX7yM?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/Yui3DZiX7yM/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxDaGFtYm9yZCUyMGNhc3RsZXxlbnwxfDB8fHwxNzk4MTc4NjE4fDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Chambord Castle",
+   "az": "Şambor qəsri"
+  },
+  "advice": {
+   "edge": "silver",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "A French king’s castle by the water.",
+    "az": "Su kənarında fransız kralının qəsri."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-19054148",
+  "detail": "Poniol, CC BY-SA 3.0",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Carrera_de_carros_romanos.jpg/960px-Carrera_de_carros_romanos.jpg",
+  "width": 4592,
+  "height": 2812,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Carrera_de_carros_romanos.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Roman chariot race",
+   "az": "Roma araba yarışı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 160,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Horses at full speed bring energy to a long wall.",
+    "az": "Çapan atlar uzun divara enerji verir."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-eU4pipU_8HA",
+  "detail": "",
+  "credit": {
+   "name": "Sylwia Bartyzel",
+   "link": "https://unsplash.com/@sylwiabartyzel?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1548013146-72479768bada?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwzfHxUYWolMjBNYWhhbHxlbnwxfDB8fHwxNzk4MTc4MjMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4803,
+  "height": 3181,
+  "color": "#404040",
+  "link": "https://unsplash.com/photos/people-near-taj-mahal-eU4pipU_8HA?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/eU4pipU_8HA/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwzfHxUYWolMjBNYWhhbHxlbnwxfDB8fHwxNzk4MTc4MjMyfDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Taj Mahal through the gate",
+   "az": "Darvazadan Tac Mahal"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#a9695a",
+   "note": {
+    "en": "The red gate frames the view and adds depth.",
+    "az": "Qırmızı darvaza mənzərəni çərçivəyə alır, dərinlik verir."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-RugN1OsUwHM",
+  "detail": "",
+  "credit": {
+   "name": "Annie Spratt",
+   "link": "https://unsplash.com/@anniespratt?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1524229648276-e66561fe45a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxMHx8SGF3YSUyME1haGFsJTIwSmFpcHVyJTIwcGFsYWNlfGVufDF8MHx8fDE3OTgxNzg2MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6394,
+  "height": 4404,
+  "color": "#a6c0c0",
+  "link": "https://unsplash.com/photos/hawa-mahal-india-RugN1OsUwHM?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/RugN1OsUwHM/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxMHx8SGF3YSUyME1haGFsJTIwSmFpcHVyJTIwcGFsYWNlfGVufDF8MHx8fDE3OTgxNzg2MTh8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "Palace of Winds, Jaipur",
+   "az": "Küləklər sarayı, Caypur"
+  },
+  "advice": {
+   "edge": "white",
+   "width": 140,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "A pink wall of 953 windows.",
+    "az": "953 pəncərəli çəhrayı divar."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-183030",
+  "detail": "Thomas Cole, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg/960px-Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+  "width": 7784,
+  "height": 5277,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Consummation of Empire",
+   "az": "İmperiyanın zirvəsi"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 160,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A whole marble city at its height, endless details.",
+    "az": "Zirvəsində olan mərmər şəhər, sonsuz detal."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-lUO-BjCiZEA",
+  "detail": "",
+  "credit": {
+   "name": "Dario Veronesi",
+   "link": "https://unsplash.com/@dariovero_?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1509024644558-2f56ce76c490?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw1fHxDb2xvc3NldW0lMjBSb21lfGVufDF8MHx8fDE3OTgxNzgyMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6000,
+  "height": 4000,
+  "color": "#260c0c",
+  "link": "https://unsplash.com/photos/photo-of-colosseum-during-golden-hour-lUO-BjCiZEA?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/lUO-BjCiZEA/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw1fHxDb2xvc3NldW0lMjBSb21lfGVufDF8MHx8fDE3OTgxNzgyMzJ8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "The Colosseum under a burning sky",
+   "az": "Alovlu səma altında Kolizey"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 160,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Rome at its most dramatic. Turn on the picture light.",
+    "az": "Romanın ən təsirli anı. Tablo işığını yandır."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-oeYFlvsNAbE",
+  "detail": "",
+  "credit": {
+   "name": "vivek vk",
+   "link": "https://unsplash.com/@vivek93?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1580294647332-8a399cd9ed45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw3fHxNeXNvcmUlMjBwYWxhY2V8ZW58MXwwfHx8MTc5ODE3ODYxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4898,
+  "height": 3265,
+  "color": "#260c0c",
+  "link": "https://unsplash.com/photos/brown-concrete-building-during-night-time-oeYFlvsNAbE?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/oeYFlvsNAbE/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw3fHxNeXNvcmUlMjBwYWxhY2V8ZW58MXwwfHx8MTc5ODE3ODYxOHww",
+  "from": "unsplash",
+  "title": {
+   "en": "Mysore Palace gate at night",
+   "az": "Gecə Maysur sarayının darvazası"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 140,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Thousands of lights on a black sky.",
+    "az": "Qara səmada minlərlə işıq."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-168724405",
+  "detail": "Unknown original painter circa 1647; Photograph taken by Muh, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Encounter_of_Humayun_%28left%29_and_Tahmasp_I_%28right%29_in_Isfahan_in_1544._Chehel_Sotoun_Palace%2C_painted_circa_1647.jpg/960px-Encounter_of_Humayun_%28left%29_and_Tahmasp_I_%28right%29_in_Isfahan_in_1544._Chehel_Sotoun_Palace%2C_painted_circa_1647.jpg",
+  "width": 2132,
+  "height": 1216,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Encounter_of_Humayun_(left)_and_Tahmasp_I_(right)_in_Isfahan_in_1544._Chehel_Sotoun_Palace,_painted_circa_1647.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Shah Tahmasp receives Humayun",
+   "az": "Şah Təhmasib Humayunu qəbul edir"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 160,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A Safavid court fresco from Isfahan, warm gold and red.",
+    "az": "İsfahandan Səfəvi sarayı freskası, isti qızılı və qırmızı."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-VFRTXGw1VjU",
+  "detail": "",
+  "credit": {
+   "name": "David Köhler",
+   "link": "https://unsplash.com/@davidkhlr?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxDb2xvc3NldW0lMjBSb21lfGVufDF8MHx8fDE3OTgxNzgyMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6293,
+  "height": 4588,
+  "color": "#73c0f3",
+  "link": "https://unsplash.com/photos/colosseum-arena-photography-VFRTXGw1VjU?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/VFRTXGw1VjU/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxDb2xvc3NldW0lMjBSb21lfGVufDF8MHx8fDE3OTgxNzgyMzJ8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "The Colosseum at blue hour",
+   "az": "Mavi saatda Kolizey"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Warm arches against deep blue.",
+    "az": "Tünd mavi önündə isti tağlar."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-mcEfqFoxQ40",
+  "detail": "",
+  "credit": {
+   "name": "Florian Hahn",
+   "link": "https://unsplash.com/@whoisflo?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1504639650150-bf773680d8c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw4fHxBbmdrb3IlMjBXYXR8ZW58MXwwfHx8MTc5ODE3ODYxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 5184,
+  "height": 3456,
+  "color": "#402640",
+  "link": "https://unsplash.com/photos/silhouette-of-trees-and-buildings-mcEfqFoxQ40?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/mcEfqFoxQ40/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw4fHxBbmdrb3IlMjBXYXR8ZW58MXwwfHx8MTc5ODE3ODYxOHww",
+  "from": "unsplash",
+  "title": {
+   "en": "Angkor Wat at sunrise",
+   "az": "Gün doğanda Anqkor-Vat"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Temple towers mirrored in purple water.",
+    "az": "Bənövşəyi suda əks olunan məbəd qüllələri."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-131749087",
+  "detail": "Chiswick Auctions, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Fath_%27Ali_Shah_Qajar_and_his_court%2C_Iran%2C_20th_century.jpg/960px-Fath_%27Ali_Shah_Qajar_and_his_court%2C_Iran%2C_20th_century.jpg",
+  "width": 2618,
+  "height": 1304,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Fath_%27Ali_Shah_Qajar_and_his_court,_Iran,_20th_century.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Fath-Ali Shah and his court",
+   "az": "Fətəli şah və sarayı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 160,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "The Qajar shah among his princes in jewel colours.",
+    "az": "Qacar şahı şahzadələr arasında, cavahir rənglərində."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-cvS-IDyGKTE",
+  "detail": "",
+  "credit": {
+   "name": "Lanju Fotografie",
+   "link": "https://unsplash.com/@lanju_fotografie?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1580677616212-2fa929e9c2cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyfHxOZXVzY2h3YW5zdGVpbiUyMGNhc3RsZXxlbnwxfDB8fHwxNzk4MTc4MjMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 5095,
+  "height": 2866,
+  "color": "#a6c0d9",
+  "link": "https://unsplash.com/photos/neuschwanstein-castle-on-snowy-german-hillside-cvS-IDyGKTE?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/cvS-IDyGKTE/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyfHxOZXVzY2h3YW5zdGVpbiUyMGNhc3RsZXxlbnwxfDB8fHwxNzk4MTc4MjMyfDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Neuschwanstein in snow",
+   "az": "Qarlı Noyşvanşteyn"
+  },
+  "advice": {
+   "edge": "silver",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Frost and white towers, calm and cool.",
+    "az": "Şaxta və ağ qüllələr, sakit və sərin."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-CbKQZmL5GE4",
+  "detail": "",
+  "credit": {
+   "name": "Krutarth Gor",
+   "link": "https://unsplash.com/@krth25?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1559554735-25c40644c2cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyMnx8TXlzb3JlJTIwcGFsYWNlfGVufDF8MHx8fDE3OTgxNzg2MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 5184,
+  "height": 3888,
+  "color": "#26260c",
+  "link": "https://unsplash.com/photos/brown-and-green-building-interior-CbKQZmL5GE4?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/CbKQZmL5GE4/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyMnx8TXlzb3JlJTIwcGFsYWNlfGVufDF8MHx8fDE3OTgxNzg2MTh8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "Green hall of Mysore Palace",
+   "az": "Maysur sarayının yaşıl zalı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 130,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A long row of emerald columns gives depth.",
+    "az": "Uzun zümrüd sütunlar cərgəsi dərinlik verir."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-15197156",
+  "detail": "Konstantin Kapıdağlı, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Ottoman_Sultan_Selim_III_%281789%29.jpg/960px-Ottoman_Sultan_Selim_III_%281789%29.jpg",
+  "width": 2311,
+  "height": 1712,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Ottoman_Sultan_Selim_III_(1789).jpg",
+  "from": "commons",
+  "title": {
+   "en": "Sultan Selim III at the Gate of Felicity",
+   "az": "Sultan III Səlim Səadət qapısında"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A full Ottoman ceremony at Topkapi Palace.",
+    "az": "Topqapı sarayında tam Osmanlı mərasimi."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-zCMh19M7tjY",
+  "detail": "",
+  "credit": {
+   "name": "vahid mazaheri",
+   "link": "https://unsplash.com/@vhdmzh?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1548440914-fcd7b0878ca0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyNnx8SXNmYWhhbiUyMG1vc3F1ZSUyMElyYW58ZW58MXwwfHx8MTc5ODE3ODIzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 5877,
+  "height": 3918,
+  "color": "#404040",
+  "link": "https://unsplash.com/photos/blue-and-orange-dome-building-zCMh19M7tjY?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/zCMh19M7tjY/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyNnx8SXNmYWhhbiUyMG1vc3F1ZSUyMElyYW58ZW58MXwwfHx8MTc5ODE3ODIzMnww",
+  "from": "unsplash",
+  "title": {
+   "en": "Dome of a royal mosque, Isfahan",
+   "az": "İsfahan, şah məscidinin günbəzi"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Blue and gold tiles that reward a close look.",
+    "az": "Yaxından baxanda açılan mavi və qızılı kaşılar."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-EY3tC81nFt0",
+  "detail": "",
+  "credit": {
+   "name": "Vicky T",
+   "link": "https://unsplash.com/@vicky_t?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1566706546199-a93ba33ce9f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyfHxBbmdrb3IlMjBXYXR8ZW58MXwwfHx8MTc5ODE3ODYxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4608,
+  "height": 2592,
+  "color": "#40260c",
+  "link": "https://unsplash.com/photos/angkor-wat-cambodia-EY3tC81nFt0?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/EY3tC81nFt0/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyfHxBbmdrb3IlMjBXYXR8ZW58MXwwfHx8MTc5ODE3ODYxOHww",
+  "from": "unsplash",
+  "title": {
+   "en": "Angkor Wat in the evening",
+   "az": "Axşam Anqkor-Vat"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 160,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Amber stone and still water.",
+    "az": "Kəhrəba daş və sakit su."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-98881227",
+  "detail": "Kamal-ol-molk, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Mirror_Hall_by_Kamal-ol-molk.JPG/960px-Mirror_Hall_by_Kamal-ol-molk.JPG",
+  "width": 2795,
+  "height": 2199,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Mirror_Hall_by_Kamal-ol-molk.JPG",
+  "from": "commons",
+  "title": {
+   "en": "The Mirror Hall, Golestan Palace",
+   "az": "Gülüstan sarayı, Güzgülü zal"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 130,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Kamal-ol-molk painted every reflection and chandelier.",
+    "az": "Kəmalülmülk hər əksi və çilçırağı ayrıca çəkib."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-Cdb3-cWZBeo",
+  "detail": "",
+  "credit": {
+   "name": "Willian Justen de Vasconcellos",
+   "link": "https://unsplash.com/@willianjusten?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1514981184024-f7fea649f6ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxMXx8QWxoYW1icmElMjBHcmFuYWRhJTIwcGFsYWNlfGVufDF8MHx8fDE3OTgxNzgyMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6000,
+  "height": 4000,
+  "color": "#8cc0c0",
+  "link": "https://unsplash.com/photos/beige-castle-within-mountain-range-Cdb3-cWZBeo?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/Cdb3-cWZBeo/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxMXx8QWxoYW1icmElMjBHcmFuYWRhJTIwcGFsYWNlfGVufDF8MHx8fDE3OTgxNzgyMzJ8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "The Alhambra in evening light",
+   "az": "Axşam işığında Əlhəmra"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 160,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Golden walls below snowy mountains.",
+    "az": "Qarlı dağların altında qızılı divarlar."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-9_P3_-sT--4",
+  "detail": "",
+  "credit": {
+   "name": "Sami Ullah",
+   "link": "https://unsplash.com/@iamnsami?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1567597435927-80055c207c1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwzfHxTY2hvbmJydW5uJTIwcGFsYWNlJTIwVmllbm5hfGVufDF8MHx8fDE3OTgxNzg2MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4845,
+  "height": 3230,
+  "color": "#0ca6d9",
+  "link": "https://unsplash.com/photos/white-concrete-building-9_P3_-sT--4?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/9_P3_-sT--4/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwzfHxTY2hvbmJydW5uJTIwcGFsYWNlJTIwVmllbm5hfGVufDF8MHx8fDE3OTgxNzg2MTh8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "Belvedere Palace, Vienna",
+   "az": "Belveder sarayı, Vyana"
+  },
+  "advice": {
+   "edge": "white",
+   "width": 140,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Green roofs and flowers, fresh and royal.",
+    "az": "Yaşıl damlar və güllər, təravətli və əzəmətli."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-92133585",
+  "detail": "Sir Edward John Poynter (1836 - 1919) – creator Details on G, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sir_Edward_John_Poynter_-_The_visit_of_the_Queen_of_Sheba_to_King_Solomon_-_Google_Art_ProjectFXD.jpg/960px-Sir_Edward_John_Poynter_-_The_visit_of_the_Queen_of_Sheba_to_King_Solomon_-_Google_Art_ProjectFXD.jpg",
+  "width": 3805,
+  "height": 2548,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Sir_Edward_John_Poynter_-_The_visit_of_the_Queen_of_Sheba_to_King_Solomon_-_Google_Art_ProjectFXD.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Queen of Sheba visits Solomon",
+   "az": "Səba məlikəsi Süleymanın yanında"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 160,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Gold lions, red columns, peacocks: pure palace.",
+    "az": "Qızıl şirlər, qırmızı sütunlar, tovuzlar: əsl saray."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-CjpcbF_osZ0",
+  "detail": "",
+  "credit": {
+   "name": "Jean-Philippe Delberghe",
+   "link": "https://unsplash.com/@jipy32?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1595841044697-86e94ea53c77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw1fHxQYWxhY2UlMjBvZiUyMFZlcnNhaWxsZXN8ZW58MXwwfHx8MTc5ODE3ODIzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6720,
+  "height": 4480,
+  "color": "#594026",
+  "link": "https://unsplash.com/photos/brown-wooden-bench-near-white-and-gold-concrete-building-CjpcbF_osZ0?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/CjpcbF_osZ0/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw1fHxQYWxhY2UlMjBvZiUyMFZlcnNhaWxsZXN8ZW58MXwwfHx8MTc5ODE3ODIzMnww",
+  "from": "unsplash",
+  "title": {
+   "en": "The Hall of Mirrors, Versailles",
+   "az": "Versal, Güzgülər zalı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Gold, crystal and light: a royal room inside yours.",
+    "az": "Qızıl, büllur və işıq: otağının içində kral zalı."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-7A8cBwsBUOA",
+  "detail": "",
+  "credit": {
+   "name": "Artem Bryzgalov",
+   "link": "https://unsplash.com/@abrizgalov?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1596679619494-27aaf90d6413?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw0fHxUb3BrYXBpJTIwcGFsYWNlJTIwaGFyZW18ZW58MXwwfHx8MTc5ODE3ODYxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 5472,
+  "height": 3648,
+  "color": "#260c0c",
+  "link": "https://unsplash.com/photos/the-ceiling-of-a-building-with-many-windows-7A8cBwsBUOA?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/7A8cBwsBUOA/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw0fHxUb3BrYXBpJTIwcGFsYWNlJTIwaGFyZW18ZW58MXwwfHx8MTc5ODE3ODYxOHww",
+  "from": "unsplash",
+  "title": {
+   "en": "Domes of the Topkapi harem",
+   "az": "Topqapı hərəminin günbəzləri"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Red and gold Ottoman ornament.",
+    "az": "Qırmızı və qızılı Osmanlı naxışı."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-20412152",
+  "detail": "Lawrence Alma-Tadema, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Sir_Lawrence_Alma-Tadema_-_The_finding_of_Moses.jpg/960px-Sir_Lawrence_Alma-Tadema_-_The_finding_of_Moses.jpg",
+  "width": 1997,
+  "height": 1274,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Sir_Lawrence_Alma-Tadema_-_The_finding_of_Moses.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Finding of Moses",
+   "az": "Musanın tapılması"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "An Egyptian princess carried above blue flowers. Light and joyful.",
+    "az": "Misir şahzadəsi mavi güllərin üstündə aparılır. Açıq və sevincli."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-nTE88akjSos",
+  "detail": "",
+  "credit": {
+   "name": "Abdullah Öğük",
+   "link": "https://unsplash.com/@abdullahoguk?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1516275860772-794f83076e30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyNnx8SGFnaWElMjBTb3BoaWF8ZW58MXwwfHx8MTc5ODE3ODIzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 5184,
+  "height": 3456,
+  "color": "#402626",
+  "link": "https://unsplash.com/photos/brown-and-black-dome-building-nTE88akjSos?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/nTE88akjSos/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyNnx8SGFnaWElMjBTb3BoaWF8ZW58MXwwfHx8MTc5ODE3ODIzMnww",
+  "from": "unsplash",
+  "title": {
+   "en": "Under the dome of Hagia Sophia",
+   "az": "Ayasofyanın günbəzi altında"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Amber light from two empires.",
+    "az": "İki imperiyadan qalan kəhrəba işıq."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-kRSFeI96Ag8",
+  "detail": "",
+  "credit": {
+   "name": "Syed Ahmad",
+   "link": "https://unsplash.com/@syedabsarahmad?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1600324832899-4031cd16c99c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw5fHxNeXNvcmUlMjBwYWxhY2V8ZW58MXwwfHx8MTc5ODE3ODYxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6720,
+  "height": 4480,
+  "color": "#73400c",
+  "link": "https://unsplash.com/photos/brown-and-beige-concrete-building-kRSFeI96Ag8?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/kRSFeI96Ag8/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw5fHxNeXNvcmUlMjBwYWxhY2V8ZW58MXwwfHx8MTc5ODE3ODYxOHww",
+  "from": "unsplash",
+  "title": {
+   "en": "Golden hall of Mysore Palace",
+   "az": "Maysur sarayının qızılı zalı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Gilded columns glow under the picture light.",
+    "az": "Qızılı sütunlar tablo işığı altında parlayır."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-755081",
+  "detail": "Lawrence Alma-Tadema, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/The_Roses_of_Heliogabalus.jpg/960px-The_Roses_of_Heliogabalus.jpg",
+  "width": 6000,
+  "height": 3694,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Roses_of_Heliogabalus.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Roses of Heliogabalus",
+   "az": "Heliogabalın gülləri"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "An emperor’s feast under falling rose petals.",
+    "az": "Tökülən gül ləçəkləri altında imperator ziyafəti."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-7fElVDKXLoQ",
+  "detail": "",
+  "credit": {
+   "name": "Austin Gardner",
+   "link": "https://unsplash.com/@formativeadventures?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1512805324802-54f4ece27421?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw3fHxBbGhhbWJyYSUyMEdyYW5hZGElMjBwYWxhY2V8ZW58MXwwfHx8MTc5ODE3ODIzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6000,
+  "height": 3923,
+  "color": "#260c0c",
+  "link": "https://unsplash.com/photos/brown-and-white-building-under-clear-blue-sky-during-daytime-7fElVDKXLoQ?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/7fElVDKXLoQ/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw3fHxBbGhhbWJyYSUyMEdyYW5hZGElMjBwYWxhY2V8ZW58MXwwfHx8MTc5ODE3ODIzMnww",
+  "from": "unsplash",
+  "title": {
+   "en": "Palace arch of the Alhambra",
+   "az": "Əlhəmra sarayının tağı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#a9695a",
+   "note": {
+    "en": "Carved lace in stone opens onto a courtyard.",
+    "az": "Daşdan oyulmuş krujeva həyətə açılır."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-ol6NK0H8eoA",
+  "detail": "",
+  "credit": {
+   "name": "Sami Ullah",
+   "link": "https://unsplash.com/@iamnsami?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1565677193171-cbf4f4b99d64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyNHx8U2Nob25icnVubiUyMHBhbGFjZSUyMFZpZW5uYXxlbnwxfDB8fHwxNzk4MTc4NjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 5038,
+  "height": 3240,
+  "color": "#d9c0d9",
+  "link": "https://unsplash.com/photos/people-walking-near-gray-concrete-multi-story-building-during-daytime-ol6NK0H8eoA?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/ol6NK0H8eoA/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyNHx8U2Nob25icnVubiUyMHBhbGFjZSUyMFZpZW5uYXxlbnwxfDB8fHwxNzk4MTc4NjE4fDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Schönbrunn Palace, Vienna",
+   "az": "Şönbrunn sarayı, Vyana"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "The summer palace of the Habsburg emperors.",
+    "az": "Habsburq imperatorlarının yay sarayı."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-154079",
+  "detail": "Claude Lorrain, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Claude_Lorrain_008.jpg/960px-Claude_Lorrain_008.jpg",
+  "width": 6000,
+  "height": 4563,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Claude_Lorrain_008.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Embarkation of the Queen of Sheba",
+   "az": "Səba məlikəsinin yola düşməsi"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 130,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Palaces beside a golden harbour at sunrise.",
+    "az": "Gün doğanda qızılı liman və saraylar."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-WU1RbgzDoAs",
+  "detail": "",
+  "credit": {
+   "name": "Anthony Choren",
+   "link": "https://unsplash.com/@tony_cm__?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1556716740-b10efdb832f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxMHx8UGFsYWNlJTIwb2YlMjBWZXJzYWlsbGVzfGVufDF8MHx8fDE3OTgxNzgyMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4032,
+  "height": 2816,
+  "color": "#0c59a6",
+  "link": "https://unsplash.com/photos/brown-concrete-building-under-cloudy-sky-WU1RbgzDoAs?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/WU1RbgzDoAs/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxMHx8UGFsYWNlJTIwb2YlMjBWZXJzYWlsbGVzfGVufDF8MHx8fDE3OTgxNzgyMzJ8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "Golden facade of Versailles",
+   "az": "Versalın qızılı fasadı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Warm stone against a stormy blue sky.",
+    "az": "Tutqun mavi səma önündə isti daş."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-faaaIwuGExo",
+  "detail": "",
+  "credit": {
+   "name": "Dorsa Masghati",
+   "link": "https://unsplash.com/@dorsamasghati?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1586972409498-2c938103a7ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyM3x8UGVyc2Vwb2xpc3xlbnwxfDB8fHwxNzk4MTc4NjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4702,
+  "height": 3129,
+  "color": "#598cc0",
+  "link": "https://unsplash.com/photos/woman-in-yellow-jacket-walking-on-white-snow-field-during-daytime-faaaIwuGExo?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/faaaIwuGExo/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyM3x8UGVyc2Vwb2xpc3xlbnwxfDB8fHwxNzk4MTc4NjE4fDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Persepolis",
+   "az": "Persepolis"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "The capital of the Persian kings of kings.",
+    "az": "Fars şahənşahlarının paytaxtı."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-1345097",
+  "detail": "Paolo Veronese, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/The_Family_of_Darius_before_Alexander_by_Paolo_Veronese_1570.jpg/960px-The_Family_of_Darius_before_Alexander_by_Paolo_Veronese_1570.jpg",
+  "width": 7689,
+  "height": 3809,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Family_of_Darius_before_Alexander_by_Paolo_Veronese_1570.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Family of Darius before Alexander",
+   "az": "Daranın ailəsi İsgəndərin önündə"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 180,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "A king’s family meets the conqueror.",
+    "az": "Şah ailəsi fatehlə üz-üzə."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-PGQjqgvpufU",
+  "detail": "",
+  "credit": {
+   "name": "Kaiyu Wu",
+   "link": "https://unsplash.com/@kaiyu_wu?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1589895009255-67c7cb06de4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxMXx8Rm9yYmlkZGVuJTIwQ2l0eSUyMEJlaWppbmd8ZW58MXwwfHx8MTc5ODE3ODIzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4592,
+  "height": 3056,
+  "color": "#59a6a6",
+  "link": "https://unsplash.com/photos/brown-and-white-concrete-building-under-blue-sky-during-daytime-PGQjqgvpufU?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/PGQjqgvpufU/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxMXx8Rm9yYmlkZGVuJTIwQ2l0eSUyMEJlaWppbmd8ZW58MXwwfHx8MTc5ODE3ODIzMnww",
+  "from": "unsplash",
+  "title": {
+   "en": "Golden roofs of the Forbidden City",
+   "az": "Qadağan olunmuş şəhərin qızılı damları"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Imperial gold on teal, bold and clean.",
+    "az": "Firuzəyi önündə imperator qızılısı, cəsarətli və təmiz."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-qUey2pOvbvc",
+  "detail": "",
+  "credit": {
+   "name": "Mert Kahveci",
+   "link": "https://unsplash.com/@mertkahveci?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1597147873356-ab36fc52dd2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxUb3BrYXBpJTIwcGFsYWNlJTIwaGFyZW18ZW58MXwwfHx8MTc5ODE3ODYxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6000,
+  "height": 4000,
+  "color": "#260c0c",
+  "link": "https://unsplash.com/photos/brown-and-white-concrete-building-qUey2pOvbvc?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/qUey2pOvbvc/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxUb3BrYXBpJTIwcGFsYWNlJTIwaGFyZW18ZW58MXwwfHx8MTc5ODE3ODYxOHww",
+  "from": "unsplash",
+  "title": {
+   "en": "The sultan’s throne, Topkapi",
+   "az": "Sultanın taxtı, Topqapı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Blue tiles and a golden canopy.",
+    "az": "Mavi kaşılar və qızılı talvar."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-546742",
+  "detail": "Jacques-Louis David / Georges Rouget, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg/960px-Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg",
+  "width": 6000,
+  "height": 3773,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Coronation_of_Napoleon_(1805-1807).jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Coronation of Napoleon",
+   "az": "Napoleonun tacqoyması"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 170,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Velvet, gold and a crown for a grand room.",
+    "az": "Böyük otaq üçün məxmər, qızıl və tac."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-5JHj33-s604",
+  "detail": "",
+  "credit": {
+   "name": "Brian Kairuz",
+   "link": "https://unsplash.com/@briankairuz?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1501232060322-aa87215ab531?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyNnx8UGV0cmElMjBKb3JkYW4lMjB0cmVhc3VyeXxlbnwxfDB8fHwxNzk4MTc4MjMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4928,
+  "height": 3264,
+  "color": "#8c5940",
+  "link": "https://unsplash.com/photos/petra-jordan-5JHj33-s604?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/5JHj33-s604/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyNnx8UGV0cmElMjBKb3JkYW4lMjB0cmVhc3VyeXxlbnwxfDB8fHwxNzk4MTc4MjMyfDA",
+  "from": "unsplash",
+  "title": {
+   "en": "The Treasury, Petra",
+   "az": "Petra xəzinəsi"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 140,
+   "wall": "#aebcae",
+   "note": {
+    "en": "A lost kingdom carved into red rock.",
+    "az": "Qırmızı qayaya oyulmuş itkin krallıq."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-G4E_ZfGhaGg",
+  "detail": "",
+  "credit": {
+   "name": "Berkin Üregen",
+   "link": "https://unsplash.com/@berkinuregen?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1601565465051-67971a2d838c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw3fHxEb2xtYWJhaGNlJTIwcGFsYWNlfGVufDF8MHx8fDE3OTgxNzg2MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 6162,
+  "height": 4108,
+  "color": "#d9d9d9",
+  "link": "https://unsplash.com/photos/white-concrete-building-near-body-of-water-during-daytime-G4E_ZfGhaGg?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/G4E_ZfGhaGg/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw3fHxEb2xtYWJhaGNlJTIwcGFsYWNlfGVufDF8MHx8fDE3OTgxNzg2MTh8MA",
+  "from": "unsplash",
+  "title": {
+   "en": "Dolmabahce Palace on the Bosphorus",
+   "az": "Boğaz sahilində Dolmabağça sarayı"
+  },
+  "advice": {
+   "edge": "silver",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "The last palace of the sultans, on blue water.",
+    "az": "Mavi su üstündə sultanların son sarayı."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-7737542",
+  "detail": "Jean-Léon Gérôme, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Geromeconde.jpg/960px-Geromeconde.jpg",
+  "width": 2650,
+  "height": 1814,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Geromeconde.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Reception at Versailles",
+   "az": "Versalda qəbul"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "The great staircase filled with banners.",
+    "az": "Bayraqlarla dolu böyük pilləkən."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-nAb-SFzL1GM",
+  "detail": "",
+  "credit": {
+   "name": "Ruben Ramirez",
+   "link": "https://unsplash.com/@pinchebesu?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1513120052856-2b18c0d4f696?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxN3x8Q29sb3NzZXVtJTIwUm9tZXxlbnwxfDB8fHwxNzk4MTc4MjMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 2704,
+  "height": 2028,
+  "color": "#f3f3f3",
+  "link": "https://unsplash.com/photos/colosseum-rome-nAb-SFzL1GM?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/nAb-SFzL1GM/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxN3x8Q29sb3NzZXVtJTIwUm9tZXxlbnwxfDB8fHwxNzk4MTc4MjMyfDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Inside the gladiators’ arena",
+   "az": "Qladiatorlar arenasının içi"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 160,
+   "wall": "#aebcae",
+   "note": {
+    "en": "You stand where the crowd once stood.",
+    "az": "Tamaşaçıların dayandığı yerdəsən."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-q7J4p8V-RWU",
+  "detail": "",
+  "credit": {
+   "name": "Elina Sitnikova",
+   "link": "https://unsplash.com/@elpan_19?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1601579931986-3e2f28a48f2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw0fHxQZXRlcmhvZiUyMHBhbGFjZXxlbnwxfDB8fHwxNzk4MTc4NjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 5299,
+  "height": 3533,
+  "color": "#f3f3f3",
+  "link": "https://unsplash.com/photos/water-fountain-in-front-of-white-concrete-building-during-daytime-q7J4p8V-RWU?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/q7J4p8V-RWU/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw0fHxQZXRlcmhvZiUyMHBhbGFjZXxlbnwxfDB8fHwxNzk4MTc4NjE4fDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Golden fountains of Peterhof",
+   "az": "Peterhofun qızılı fəvvarələri"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#aebcae",
+   "note": {
+    "en": "The Russian tsar’s palace and its gilded statues.",
+    "az": "Rus çarının sarayı və qızılı heykəlləri."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-22475446",
+  "detail": "Edwin Lord Weeks, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Weeks_Edwin_Lord_A_Court_in_The_Alhambra_in_the_Time_of_the_Moors.jpg/960px-Weeks_Edwin_Lord_A_Court_in_The_Alhambra_in_the_Time_of_the_Moors.jpg",
+  "width": 3000,
+  "height": 1940,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Weeks_Edwin_Lord_A_Court_in_The_Alhambra_in_the_Time_of_the_Moors.jpg",
+  "from": "commons",
+  "title": {
+   "en": "A court in the Alhambra",
+   "az": "Əlhəmra sarayında həyət"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#a9695a",
+   "note": {
+    "en": "Still water, arches and swans in amber light.",
+    "az": "Kəhrəba işıqda sakit su, tağlar və qu quşları."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-Gwj4W77Hr-g",
+  "detail": "",
+  "credit": {
+   "name": "Hasan Almasi",
+   "link": "https://unsplash.com/@hasanalmasi?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1624746068623-d3f9c4ce5739?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxJc2ZhaGFuJTIwbW9zcXVlJTIwSXJhbnxlbnwxfDB8fHwxNzk4MTc4MjMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4536,
+  "height": 2982,
+  "color": "#f3f3f3",
+  "link": "https://unsplash.com/photos/white-and-blue-dome-building-Gwj4W77Hr-g?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/Gwj4W77Hr-g/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxJc2ZhaGFuJTIwbW9zcXVlJTIwSXJhbnxlbnwxfDB8fHwxNzk4MTc4MjMyfDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Turquoise domes of Isfahan",
+   "az": "İsfahanın firuzəyi günbəzləri"
+  },
+  "advice": {
+   "edge": "white",
+   "width": 140,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Bright Safavid blue for a light wall.",
+    "az": "Açıq divar üçün parlaq Səfəvi mavisi."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-LTRelMRuXnY",
+  "detail": "",
+  "credit": {
+   "name": "Louisedoeslife",
+   "link": "https://unsplash.com/@louisedoeslife?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1588437025932-b2376801d051?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwzfHxXaW50ZXIlMjBQYWxhY2UlMjBIZXJtaXRhZ2UlMjBpbnRlcmlvcnxlbnwxfDB8fHwxNzk4MTc4NjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4896,
+  "height": 3672,
+  "color": "#8c7359",
+  "link": "https://unsplash.com/photos/white-and-brown-wooden-bench-LTRelMRuXnY?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/LTRelMRuXnY/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwzfHxXaW50ZXIlMjBQYWxhY2UlMjBIZXJtaXRhZ2UlMjBpbnRlcmlvcnxlbnwxfDB8fHwxNzk4MTc4NjE4fDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Grand staircase of the Winter Palace",
+   "az": "Qış sarayının böyük pilləkəni"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 130,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "White marble, gold and a red carpet.",
+    "az": "Ağ mərmər, qızıl və qırmızı xalça."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-103692536",
+  "detail": "Edwin Lord Weeks, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Edwin_lord_weeks_lake_at_oodeypore_india_060944%29.jpg/960px-Edwin_lord_weeks_lake_at_oodeypore_india_060944%29.jpg",
+  "width": 3200,
+  "height": 1918,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Edwin_lord_weeks_lake_at_oodeypore_india_060944).jpg",
+  "from": "commons",
+  "title": {
+   "en": "Lake palace at Udaipur",
+   "az": "Udaypurda göl sarayı"
+  },
+  "advice": {
+   "edge": "silver",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A white Indian palace mirrored in the lake.",
+    "az": "Göldə əks olunan ağ hind sarayı."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-LkyYLdL3WxE",
+  "detail": "",
+  "credit": {
+   "name": "Rafik Wahba",
+   "link": "https://unsplash.com/@rafikwahba?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1614555383820-941c466f1b52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxGb3JiaWRkZW4lMjBDaXR5JTIwQmVpamluZ3xlbnwxfDB8fHwxNzk4MTc4MjMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4371,
+  "height": 2744,
+  "color": "#262626",
+  "link": "https://unsplash.com/photos/guardian-lion-at-hall-of-supreme-harmony-LkyYLdL3WxE?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/LkyYLdL3WxE/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwxfHxGb3JiaWRkZW4lMjBDaXR5JTIwQmVpamluZ3xlbnwxfDB8fHwxNzk4MTc4MjMyfDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Guardian lion of the Forbidden City",
+   "az": "Qadağan olunmuş şəhərin keşikçi şiri"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 130,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "A bronze lion that guards the room.",
+    "az": "Otağı qoruyan tunc şir."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-179540134",
+  "detail": "Liminalartist, CC BY 4.0",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Topkapi_Palace_Imperial_Hall_Harem_.jpg_04.jpg/960px-Topkapi_Palace_Imperial_Hall_Harem_.jpg_04.jpg",
+  "width": 4000,
+  "height": 3000,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Topkapi_Palace_Imperial_Hall_Harem_.jpg_04.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Throne room, Topkapi harem",
+   "az": "Topqapı, taxt otağı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 130,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Tiles, carpet and the sultan’s seat.",
+    "az": "Kaşılar, xalça və sultanın taxtı."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-JbWg7W953LY",
+  "detail": "",
+  "credit": {
+   "name": "Lewis J Goetz",
+   "link": "https://unsplash.com/@lgoetz?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1623621534850-d325a1980c7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyfHxIYWdpYSUyMFNvcGhpYXxlbnwxfDB8fHwxNzk4MTc4MjMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 4979,
+  "height": 3319,
+  "color": "#a6c0c0",
+  "link": "https://unsplash.com/photos/hagia-sophia-in-istanbul-JbWg7W953LY?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/JbWg7W953LY/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHwyfHxIYWdpYSUyMFNvcGhpYXxlbnwxfDB8fHwxNzk4MTc4MjMyfDA",
+  "from": "unsplash",
+  "title": {
+   "en": "Hagia Sophia, Istanbul",
+   "az": "Ayasofya, İstanbul"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 140,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Soft morning colours, easy on the eye.",
+    "az": "Yumşaq səhər rəngləri, gözü yormur."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-154400121",
+  "detail": "Basile Morin, CC BY-SA 4.0",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Interior_view_of_the_Geunjeongjeon_Hall_at_Gyeongbokgung_Palace_in_Seoul.jpg/960px-Interior_view_of_the_Geunjeongjeon_Hall_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+  "width": 4977,
+  "height": 3318,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Interior_view_of_the_Geunjeongjeon_Hall_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Throne hall, Gyeongbokgung",
+   "az": "Kyonbokqun taxt zalı"
+  },
+  "advice": {
+   "edge": "black",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Korean royal red and green, perfectly symmetrical.",
+    "az": "Koreya kral qırmızısı və yaşılı, tam simmetrik."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "unsplash-MJB-2hNhkI4",
+  "detail": "",
+  "credit": {
+   "name": "Briana Tozour",
+   "link": "https://unsplash.com/@britozour?utm_source=tablo&utm_medium=referral"
+  },
+  "image": "https://images.unsplash.com/photo-1603683072984-50fcbfbbe3a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw4fHxSb21hbiUyMEZvcnVtJTIwYW5jaWVudCUyMFJvbWV8ZW58MXwwfHx8MTc5ODE3ODIzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "width": 5877,
+  "height": 3918,
+  "color": "#d9d9d9",
+  "link": "https://unsplash.com/photos/white-concrete-building-under-white-clouds-during-daytime-MJB-2hNhkI4?utm_source=tablo&utm_medium=referral",
+  "used": "https://api.unsplash.com/photos/MJB-2hNhkI4/download?ixid=M3w5MDQwMjd8MHwxfHNlYXJjaHw4fHxSb21hbiUyMEZvcnVtJTIwYW5jaWVudCUyMFJvbWV8ZW58MXwwfHx8MTc5ODE3ODIzMnww",
+  "from": "unsplash",
+  "title": {
+   "en": "Trajan’s Forum, Rome",
+   "az": "Trayan forumu, Roma"
+  },
+  "advice": {
+   "edge": "wood",
+   "width": 150,
+   "wall": "#a9695a",
+   "note": {
+    "en": "Columns and domes in quiet ivory tones.",
+    "az": "Sakit fildişi tonlarında sütunlar və günbəzlər."
+   }
+  }
+ },
+ {
+  "group": "empire",
+  "id": "photo-52040289",
+  "detail": "Diego Delso, CC BY-SA 4.0",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mezquita_Shah%2C_Isfah%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-20%2C_DD_64.jpg/960px-Mezquita_Shah%2C_Isfah%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-20%2C_DD_64.jpg",
+  "width": 7082,
+  "height": 4770,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Mezquita_Shah,_Isfah%C3%A1n,_Ir%C3%A1n,_2016-09-20,_DD_64.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Shah Mosque portal, Isfahan",
+   "az": "İsfahan, Şah məscidinin portalı"
+  },
+  "advice": {
+   "edge": "silver",
+   "width": 150,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "Safavid blue tiles that change with the light.",
+    "az": "İşıqla dəyişən Səfəvi mavi kaşıları."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-34320141",
+  "detail": "Jan Willem Pieneman, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/De_Slag_bij_Waterloo_Rijksmuseum_SK-A-1115.jpeg/960px-De_Slag_bij_Waterloo_Rijksmuseum_SK-A-1115.jpeg",
+  "width": 9818,
+  "height": 6500,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:De_Slag_bij_Waterloo_Rijksmuseum_SK-A-1115.jpeg",
+  "from": "commons",
+  "title": {
+   "en": "The Battle of Waterloo",
+   "az": "Vaterloo döyüşü"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 160,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Wellington hears that help is coming. The end of Napoleon’s empire.",
+    "az": "Vellinqton köməyin gəldiyini eşidir. Napoleon imperiyasının sonu."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-40539680",
+  "detail": "Copy after Elizabeth Butler, photo: Dennis Jarvis, CC BY-SA 2.0",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Belgium-6681_-_Scots_Greys_%2814131448666%29.jpg/960px-Belgium-6681_-_Scots_Greys_%2814131448666%29.jpg",
+  "width": 6000,
+  "height": 4000,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Belgium-6681_-_Scots_Greys_(14131448666).jpg",
+  "from": "commons",
+  "title": {
+   "en": "Charge of the Scots Greys, Waterloo",
+   "az": "Vaterloo, Şotland süvarilərinin hücumu"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Raised swords and horses at full speed.",
+    "az": "Qaldırılmış qılınclar və tam sürətlə çapan atlar."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-22174956",
+  "detail": "Antoine-Jean Gros, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Antoine-Jean_Gros_-_Napoleon_on_the_Battlefield_of_Eylau_-_Google_Art_Project.jpg/960px-Antoine-Jean_Gros_-_Napoleon_on_the_Battlefield_of_Eylau_-_Google_Art_Project.jpg",
+  "width": 7621,
+  "height": 5455,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Antoine-Jean_Gros_-_Napoleon_on_the_Battlefield_of_Eylau_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Napoleon on the battlefield of Eylau",
+   "az": "Napoleon Eylau döyüş meydanında"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "The emperor among his soldiers in the snow.",
+    "az": "İmperator qar içində əsgərlərinin arasında."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-254720",
+  "detail": "François Gérard, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29.jpg/960px-La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29.jpg",
+  "width": 4000,
+  "height": 1983,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:La_bataille_d%27Austerlitz._2_decembre_1805_(Fran%C3%A7ois_G%C3%A9rard).jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Battle of Austerlitz",
+   "az": "Austerlits döyüşü"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 180,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Napoleon’s greatest victory, 2 December 1805.",
+    "az": "Napoleonun ən böyük qələbəsi, 2 dekabr 1805."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-13361706",
+  "detail": "Antoine-Jean Gros, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Antoine-Jean_Gros_-_Bataille_d%27Aboukir%2C_25_juillet_1799_-_Google_Art_Project.jpg/960px-Antoine-Jean_Gros_-_Bataille_d%27Aboukir%2C_25_juillet_1799_-_Google_Art_Project.jpg",
+  "width": 6060,
+  "height": 3617,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Antoine-Jean_Gros_-_Bataille_d%27Aboukir,_25_juillet_1799_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Battle of Aboukir",
+   "az": "Əbukir döyüşü"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 160,
+   "wall": "#a9695a",
+   "note": {
+    "en": "Sabres and cavalry in close combat, Egypt 1799.",
+    "az": "Qılınclar və süvarilər əlbəyaxa döyüşdə, Misir 1799."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-21997544",
+  "detail": "Édouard Detaille, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Edouard_Detaille_-_Vive_L%27Empereur_-_Google_Art_Project.jpg/960px-Edouard_Detaille_-_Vive_L%27Empereur_-_Google_Art_Project.jpg",
+  "width": 4966,
+  "height": 4241,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Edouard_Detaille_-_Vive_L%27Empereur_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Vive l’Empereur!",
+   "az": "Yaşasın İmperator!"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 130,
+   "wall": "#2f5148",
+   "note": {
+    "en": "French hussars charge with drawn sabres.",
+    "az": "Fransız husarları siyrilmiş qılıncla hücuma keçir."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-4082016",
+  "detail": "Elizabeth Thompson, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Butler_Lady_Quatre_Bras_1815.jpg/960px-Butler_Lady_Quatre_Bras_1815.jpg",
+  "width": 5685,
+  "height": 2546,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Butler_Lady_Quatre_Bras_1815.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The 28th Regiment at Quatre Bras",
+   "az": "28-ci alay Katr-Bra döyüşündə"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 180,
+   "wall": "#2f5148",
+   "note": {
+    "en": "A British square holds against French cavalry, 1815.",
+    "az": "İngilis alayı fransız süvarilərinə qarşı dayanır, 1815."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-194146585",
+  "detail": "Viktor Barvitius, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/1860_Barvitius_Johann_von_B%C3%B6hmen_in_der_Schlacht_von_Cr%C3%A9cy_Nationalgalerie_Prag_anagoria.jpg/960px-1860_Barvitius_Johann_von_B%C3%B6hmen_in_der_Schlacht_von_Cr%C3%A9cy_Nationalgalerie_Prag_anagoria.jpg",
+  "width": 12066,
+  "height": 9000,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:1860_Barvitius_Johann_von_B%C3%B6hmen_in_der_Schlacht_von_Cr%C3%A9cy_Nationalgalerie_Prag_anagoria.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Battle of Crécy",
+   "az": "Kresi döyüşü"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Hundred Years’ War, England against France: the blind king of Bohemia rides into battle.",
+    "az": "Yüzillik müharibə, İngiltərə Fransaya qarşı: kor Bohemiya kralı döyüşə girir."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-49004656",
+  "detail": "Jan Matejko, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Jan_Matejko%2C_Bitwa_pod_Grunwaldem.jpg/960px-Jan_Matejko%2C_Bitwa_pod_Grunwaldem.jpg",
+  "width": 11788,
+  "height": 5235,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Jan_Matejko,_Bitwa_pod_Grunwaldem.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Battle of Grunwald",
+   "az": "Qrunvald döyüşü"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 200,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Knights, swords and lances fill every corner.",
+    "az": "Cəngavərlər, qılınclar və nizələr hər küncü doldurur."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-1624092",
+  "detail": "Clarkson Frederick Stanfield, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg/960px-The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg",
+  "width": 5317,
+  "height": 3048,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Battle of Trafalgar",
+   "az": "Trafalqar döyüşü"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 160,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "The British fleet against France and Spain, 1805.",
+    "az": "İngilis donanması Fransa və İspaniyaya qarşı, 1805."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-77816629",
+  "detail": "Hendrik Frans Schaefels, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hendrik_Frans_Schaefels_-_Lord_Nelson_at_the_Battle_of_Trafalgar.jpg/960px-Hendrik_Frans_Schaefels_-_Lord_Nelson_at_the_Battle_of_Trafalgar.jpg",
+  "width": 4296,
+  "height": 2696,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Hendrik_Frans_Schaefels_-_Lord_Nelson_at_the_Battle_of_Trafalgar.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Nelson at Trafalgar",
+   "az": "Nelson Trafalqarda"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "On deck beside the cannon as the battle rages.",
+    "az": "Döyüşün qızğın çağında göyərtədə, topların yanında."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-141363351",
+  "detail": "Hendrik Frans Schaefels, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Hendrik_Frans_Schaefels_-_The_ship_Algeciras_at_the_Battle_of_Trafalgar.jpg/960px-Hendrik_Frans_Schaefels_-_The_ship_Algeciras_at_the_Battle_of_Trafalgar.jpg",
+  "width": 6893,
+  "height": 4429,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Hendrik_Frans_Schaefels_-_The_ship_Algeciras_at_the_Battle_of_Trafalgar.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The ship Algeciras at Trafalgar",
+   "az": "“Alxesiras” gəmisi Trafalqarda"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Cannon smoke and torn sails.",
+    "az": "Top tüstüsü və cırılmış yelkənlər."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-130666273",
+  "detail": "Ferdinand Perrot, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ferdinand_Perrot_-_Combat_de_Trafalgar.jpg/960px-Ferdinand_Perrot_-_Combat_de_Trafalgar.jpg",
+  "width": 4487,
+  "height": 3471,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Ferdinand_Perrot_-_Combat_de_Trafalgar.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Sea fight at Trafalgar",
+   "az": "Trafalqarda dəniz döyüşü"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 130,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Warships fire broadside in golden light.",
+    "az": "Gəmilər qızılı işıqda yan toplarından atəş açır."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-130666340",
+  "detail": "Ferdinand Perrot, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ferdinand_Perrot_-_Le_vaisseau_Le_Vengeur_au_combat_du_13_Prairial.jpg/960px-Ferdinand_Perrot_-_Le_vaisseau_Le_Vengeur_au_combat_du_13_Prairial.jpg",
+  "width": 4561,
+  "height": 3523,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Ferdinand_Perrot_-_Le_vaisseau_Le_Vengeur_au_combat_du_13_Prairial.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Vengeur against the British fleet",
+   "az": "“Vanjör” ingilis donanmasına qarşı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 130,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "French and British ships, 1 June 1794.",
+    "az": "Fransız və ingilis gəmiləri, 1 iyun 1794."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-21865917",
+  "detail": "Philip James de Loutherbourg, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Philip_James_de_Loutherbourg_-_The_Battle_of_Alexandria%2C_21_March_1801_-_Google_Art_Project.jpg/960px-Philip_James_de_Loutherbourg_-_The_Battle_of_Alexandria%2C_21_March_1801_-_Google_Art_Project.jpg",
+  "width": 4001,
+  "height": 2805,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Philip_James_de_Loutherbourg_-_The_Battle_of_Alexandria,_21_March_1801_-_Google_Art_Project.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Battle of Alexandria, 1801",
+   "az": "İsgəndəriyyə döyüşü, 1801"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#aebcae",
+   "note": {
+    "en": "The British army defeats the French in Egypt.",
+    "az": "İngilis ordusu Misirdə fransızları məğlub edir."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-33785954",
+  "detail": "John Wootton, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Battle_of_Blenheim_%281704%29%4001.JPG/960px-Battle_of_Blenheim_%281704%29%4001.JPG",
+  "width": 4230,
+  "height": 2890,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Battle_of_Blenheim_(1704)@01.JPG",
+  "from": "commons",
+  "title": {
+   "en": "The Battle of Blenheim",
+   "az": "Blenhaym döyüşü"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 150,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "England and its allies against France, 1704.",
+    "az": "İngiltərə və müttəfiqləri Fransaya qarşı, 1704."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-15604320",
+  "detail": "Rijksmuseum, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/De_prins_van_Oranje_aan_het_hoofd_van_het_vijfde_bataljon_Nationale_Militie_bij_Quatre_Bras%2C_16_juni_1815.jpg/960px-De_prins_van_Oranje_aan_het_hoofd_van_het_vijfde_bataljon_Nationale_Militie_bij_Quatre_Bras%2C_16_juni_1815.jpg",
+  "width": 6936,
+  "height": 5024,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:De_prins_van_Oranje_aan_het_hoofd_van_het_vijfde_bataljon_Nationale_Militie_bij_Quatre_Bras,_16_juni_1815.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Prince of Orange at Quatre Bras",
+   "az": "Oranj şahzadəsi Katr-Bra döyüşündə"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#e4dfd4",
+   "note": {
+    "en": "He leads the charge with his hat in the air.",
+    "az": "Papağını havaya qaldırıb hücuma başçılıq edir."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-12369258",
+  "detail": "Giulio Romano, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Battle_of_the_Milvian_Bridge_by_Giulio_Romano%2C_1520-24.jpg/960px-Battle_of_the_Milvian_Bridge_by_Giulio_Romano%2C_1520-24.jpg",
+  "width": 4433,
+  "height": 1858,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Milvian_Bridge_by_Giulio_Romano,_1520-24.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Battle of the Milvian Bridge",
+   "az": "Mulvi körpüsü döyüşü"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 200,
+   "wall": "#a9695a",
+   "note": {
+    "en": "Emperor Constantine’s Romans fight for Rome, 312.",
+    "az": "İmperator Konstantinin romalıları Roma uğrunda döyüşür, 312."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-294968",
+  "detail": "Jan Brueghel the Elder, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Battle_of_Gaugamela.jpg/960px-Battle_of_Gaugamela.jpg",
+  "width": 5591,
+  "height": 3546,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Battle_of_Gaugamela.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Alexander against Darius",
+   "az": "İsgəndər Daraya qarşı"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Thousands of tiny soldiers. You find a new scene every time.",
+    "az": "Minlərlə kiçik əsgər. Hər dəfə yeni səhnə tapırsan."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-16980576",
+  "detail": "Painter: Dennis Malone Carter, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Decatur_Boarding_the_Tripolitan_Gunboat.jpg/960px-Decatur_Boarding_the_Tripolitan_Gunboat.jpg",
+  "width": 5079,
+  "height": 3717,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Decatur_Boarding_the_Tripolitan_Gunboat.jpg",
+  "from": "commons",
+  "title": {
+   "en": "Boarding the gunboat",
+   "az": "Top qayığına hücum"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Hand-to-hand fighting with swords at sea, 1804.",
+    "az": "Dənizdə qılıncla əlbəyaxa döyüş, 1804."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-48632162",
+  "detail": "January Suchodolski, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/January_Suchodolski%2C_Bitwa_pod_Somosierr%C4%85.jpg/960px-January_Suchodolski%2C_Bitwa_pod_Somosierr%C4%85.jpg",
+  "width": 5906,
+  "height": 4355,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:January_Suchodolski,_Bitwa_pod_Somosierr%C4%85.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Battle of Somosierra",
+   "az": "Somosyerra döyüşü"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 140,
+   "wall": "#aebcae",
+   "note": {
+    "en": "Cavalry storms a mountain pass under cannon fire.",
+    "az": "Süvarilər top atəşi altında dağ keçidinə hücum edir."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-138331143",
+  "detail": "Horace Vernet, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Valmy_Battle_paintingFXD.jpg/960px-Valmy_Battle_paintingFXD.jpg",
+  "width": 6926,
+  "height": 4226,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Valmy_Battle_paintingFXD.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Battle of Valmy",
+   "az": "Valmi döyüşü"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 160,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Cannon smoke around the famous windmill, 1792.",
+    "az": "Məşhur yeldəyirmanının ətrafında top tüstüsü, 1792."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-12887939",
+  "detail": "Horace Vernet, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Vernet-Battle_of_Hanau.jpg/960px-Vernet-Battle_of_Hanau.jpg",
+  "width": 6948,
+  "height": 4226,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Vernet-Battle_of_Hanau.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Battle of Hanau",
+   "az": "Hanau döyüşü"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 160,
+   "wall": "#2f5148",
+   "note": {
+    "en": "Napoleon’s guard and guns at the edge of the forest.",
+    "az": "Meşə kənarında Napoleonun qvardiyası və topları."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-115663914",
+  "detail": "Horace Vernet, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/The_battle_of_Montmirail_in_1814_%281822%29%2C_by_Horace_Vernet.jpg/960px-The_battle_of_Montmirail_in_1814_%281822%29%2C_by_Horace_Vernet.jpg",
+  "width": 6891,
+  "height": 4226,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:The_battle_of_Montmirail_in_1814_(1822),_by_Horace_Vernet.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Battle of Montmirail",
+   "az": "Monmiray döyüşü"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 160,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "The Old Guard attacks under an evening sky.",
+    "az": "Köhnə qvardiya axşam səması altında hücuma keçir."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-507094",
+  "detail": "Jean-Antoine-Siméon Fort, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Battle_of_Eylau_1807_by_Jean-Antoine-Sim%C3%A9on.jpg/960px-Battle_of_Eylau_1807_by_Jean-Antoine-Sim%C3%A9on.jpg",
+  "width": 4400,
+  "height": 2690,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Battle_of_Eylau_1807_by_Jean-Antoine-Sim%C3%A9on.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The attack at Eylau",
+   "az": "Eylau hücumu"
+  },
+  "advice": {
+   "edge": "silver",
+   "width": 150,
+   "wall": "#3c4a5e",
+   "note": {
+    "en": "Dark columns cross a white winter field.",
+    "az": "Tünd sıralar ağ qış çölünü keçir."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-141489284",
+  "detail": "Andrea Vicentino, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/%28Venice%29_Battaglia_di_Lepanto_-_Andrea_Vicentino_-_Correr_Museum.jpg/960px-%28Venice%29_Battaglia_di_Lepanto_-_Andrea_Vicentino_-_Correr_Museum.jpg",
+  "width": 7594,
+  "height": 3643,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:(Venice)_Battaglia_di_Lepanto_-_Andrea_Vicentino_-_Correr_Museum.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The Battle of Lepanto",
+   "az": "Lepanto döyüşü"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 200,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "Hundreds of galleys, Ottomans against the Holy League, 1571.",
+    "az": "Yüzlərlə qalera, Osmanlı Müqəddəs Liqaya qarşı, 1571."
+   }
+  }
+ },
+ {
+  "group": "war",
+  "id": "photo-11425070",
+  "detail": "Anonymer, zeitgenössischer Maler, Public domain",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Anonym_Entsatz_Wien_1683.jpg/960px-Anonym_Entsatz_Wien_1683.jpg",
+  "width": 15800,
+  "height": 9413,
+  "color": "#6b5f4a",
+  "link": "https://commons.wikimedia.org/wiki/File:Anonym_Entsatz_Wien_1683.jpg",
+  "from": "commons",
+  "title": {
+   "en": "The relief of Vienna, 1683",
+   "az": "Vyana döyüşü, 1683"
+  },
+  "advice": {
+   "edge": "gold",
+   "width": 170,
+   "wall": "#5b2c2e",
+   "note": {
+    "en": "A huge battle beneath the city walls.",
+    "az": "Şəhər divarları altında nəhəng döyüş."
+   }
+  }
+ }
+]

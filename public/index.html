@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tablo: see a painting on your wall before you print it</title>
+  <meta name="description" content="Pick a painting, set its size in centimetres, choose a frame and hang it in a 3D living room.">
+  <meta name="theme-color" content="#0f2b26">
+  <link rel="preload" href="/vendor/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='6' width='26' height='20' fill='%23c99a3f'/><rect x='7' y='10' width='18' height='12' fill='%231f4a42'/></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{ "imports": { "three": "/vendor/three/build/three.module.js", "three/addons/": "/vendor/three/examples/jsm/" } }</script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="#top">Tablo</a>
+    <nav>
+      <a href="#gallery" data-i18n="navGallery"></a>
+      <a href="#my-wall" class="nav-mine" data-i18n="mine"></a>
+    </nav>
+    <button id="lang" class="quiet" type="button"></button>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="hero-words">
+      <h1 data-i18n="heroTitle"></h1>
+      <p data-i18n="heroText"></p>
+      <div class="hero-actions">
+        <button id="hero-room" class="primary" type="button" data-i18n="heroRoom" disabled></button>
+        <a class="button" href="#gallery" data-i18n="heroBrowse"></a>
+      </div>
+    </div>
+    <div class="hero-wall">
+      <button id="hero-lamp" class="lamp" type="button" aria-pressed="false"></button>
+      <img id="hero-picture" class="frame-gold" src="/img?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F61%2FThomas_Cole_-_The_Past_-_1838.jpg%2F960px-Thomas_Cole_-_The_Past_-_1838.jpg&large" width="2000" height="1283" alt="" fetchpriority="high">
+      <p id="hero-label"></p>
+    </div>
+  </section>
+
+  <main>
+    <section id="gallery" aria-labelledby="found-title">
+      <h2 id="found-title" data-i18n="found"></h2>
+      <div class="shelf">
+        <div id="topics" class="tabs"></div>
+        <div id="styles" class="tabs chips" hidden></div>
+      </div>
+      <p class="note" id="topic-note"></p>
+      <div id="found" class="wall"></div>
+      <p id="found-note" class="empty" role="status" hidden></p>
+      <button id="more" class="button more" type="button" hidden></button>
+      <p class="searches">
+        <a id="found-search" class="textlink" target="_blank" rel="noopener noreferrer" hidden></a>
+        <a id="unsplash-search" class="textlink" target="_blank" rel="noopener noreferrer" hidden></a>
+      </p>
+    </section>
+    <section id="my-wall" aria-labelledby="mine-title">
+      <h2 id="mine-title" data-i18n="mine"></h2>
+      <form id="add" class="add">
+        <label for="link" class="sr" data-i18n="linkLabel"></label>
+        <input id="link" name="link" type="text" inputmode="url" autocomplete="off" spellcheck="false" required data-i18n-placeholder="linkHint">
+        <button class="primary" data-i18n="add"></button>
+      </form>
+      <ul id="sources" class="sources"></ul>
+      <div id="mine" class="wall"></div>
+      <p id="mine-empty" class="empty" data-i18n="mineEmpty" hidden></p>
+    </section>
+  </main>
+  <footer><p data-i18n="credits"></p></footer>
+  <p id="message" class="message" role="status" aria-live="polite"></p>
+
+  <dialog id="viewer" class="viewer" aria-labelledby="viewer-title">
+    <div id="viewer-stage" class="viewer-stage">
+      <img id="viewer-image" alt="">
+      <button id="viewer-previous" class="step previous" type="button" data-i18n-label="previous"></button>
+      <button id="viewer-next" class="step next" type="button" data-i18n-label="next"></button>
+    </div>
+    <div class="viewer-side">
+      <h2 id="viewer-title"></h2>
+      <p id="viewer-detail"></p>
+      <p id="viewer-note" class="advice" hidden></p>
+      <p id="viewer-print-note"></p>
+      <div class="viewer-actions">
+        <button id="viewer-canvas" class="primary" type="button" data-i18n="paintIt"></button>
+        <a id="viewer-print" class="button" target="_blank" rel="noopener noreferrer" data-i18n="printFile"></a>
+        <a id="viewer-link" class="button" target="_blank" rel="noopener noreferrer"></a>
+        <button id="viewer-keep" class="button" type="button" data-i18n="keep"></button>
+        <button id="viewer-remove" class="button" type="button" data-i18n="remove"></button>
+      </div>
+    </div>
+    <button id="viewer-close" class="close" type="button" data-i18n-label="close"></button>
+  </dialog>
+
+  <dialog id="studio" class="studio" aria-labelledby="studio-title">
+    <div class="stage">
+      <canvas id="stage" tabindex="0" data-i18n-label="stageLabel"></canvas>
+      <p id="stage-status" class="stage-status" role="status"></p>
+    </div>
+    <form id="controls" class="controls">
+      <h2 id="studio-title" data-i18n="studio"></h2>
+      <fieldset class="size">
+        <legend data-i18n="size"></legend>
+        <label><span data-i18n="width"></span><input id="width" type="number" min="10" max="300" inputmode="numeric"></label>
+        <label><span data-i18n="height"></span><input id="height" type="number" min="10" max="200" inputmode="numeric"></label>
+        <label class="check"><input id="keep-shape" type="checkbox" checked><span data-i18n="keepShape"></span></label>
+      </fieldset>
+      <fieldset class="edges">
+        <legend data-i18n="edges"></legend>
+        <label><input type="radio" name="edge" value="wrap" checked><i class="edge-wrap"></i><span data-i18n="edgeWrap"></span></label>
+        <label><input type="radio" name="edge" value="white"><i class="edge-white"></i><span data-i18n="edgeWhite"></span></label>
+        <label><input type="radio" name="edge" value="black"><i class="edge-black"></i><span data-i18n="edgeBlack"></span></label>
+        <label><input type="radio" name="edge" value="wood"><i class="edge-wood"></i><span data-i18n="edgeWood"></span></label>
+        <label><input type="radio" name="edge" value="gold"><i class="edge-gold"></i><span data-i18n="edgeGold"></span></label>
+        <label><input type="radio" name="edge" value="silver"><i class="edge-silver"></i><span data-i18n="edgeSilver"></span></label>
+      </fieldset>
+      <label class="range"><span data-i18n="strength"></span><input id="strength" type="range" min="0" max="100" value="55"></label>
+      <fieldset id="walls" class="walls" hidden><legend data-i18n="wallColor"></legend></fieldset>
+      <div class="studio-actions">
+        <button id="light" class="light" type="button" aria-pressed="false"></button>
+        <button id="show" class="primary" type="button"></button>
+      </div>
+    </form>
+    <button id="studio-close" class="close" type="button" data-i18n-label="close"></button>
+  </dialog>
+</body>
+</html>

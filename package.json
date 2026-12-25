@@ -1,0 +1,20 @@
+{
+  "name": "tablo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "build": "node build.mjs",
+    "snapshot": "node snapshot.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@vercel/functions": "^4.0.8",
+    "sharp": "^0.35.6",
+    "three": "^0.188.0"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
