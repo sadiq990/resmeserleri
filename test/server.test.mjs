@@ -283,3 +283,11 @@ test('screen pictures are resized and a dead address falls through to the next',
   assert.equal((await sharp(await screenImage(['b'], true, from)).metadata()).width, 2000);
   await assert.rejects(screenImage(['a'], false, from), { code: 'offline' });
 });
+
+test('the opening picture is a real file of the size the page states', async () => {
+  const { width, height, format } = await (await import('sharp')).default('public/hero.webp').metadata();
+  const [page, app] = ['index.html', 'app.js'].map((name) => readFileSync(new URL(`../public/${name}`, import.meta.url), 'utf8'));
+  assert.equal(format, 'webp');
+  assert.ok(page.includes(`src="/hero.webp" width="${width}" height="${height}"`));
+  assert.ok(app.includes(`width: ${width}, height: ${height}`));
+});

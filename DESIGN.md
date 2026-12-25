@@ -33,7 +33,8 @@ Museum requests carry a generic client name, never personal details.
 
 ## Look
 A painted gallery wall: deep green, brass accent, one typeface (Archivo, wide cut for headings, covers Azerbaijani).
-The page opens on one framed painting whose lamp comes on once. A clicked picture grows into its own room, painted in
+The page opens on the owner's own picture, framed, whose lamp comes on once. A click opens it like any other.
+The studio starts every picture with no added paint. A clicked picture grows into its own room, painted in
 the wall colour that suits it. Phones get one picture per row, swipe between pictures and a bottom sheet in the studio.
 
 ## Tasks
@@ -58,7 +59,7 @@ the wall colour that suits it. Phones get one picture per row, swipe between pic
 - Automatic topics keep landscape pictures only (ratio 1.15 to 2.4). Pasted Pinterest links keep any shape.
 - Gold and silver frames are a moulding profile swept around the canvas (`public/moulding.js`).
 - The picture light hangs above every canvas. The button or a press on the lamp switches it. Switching it on dims the daylight.
-- In the room two long wall lights stand beside the picture. They follow its size and place, share its switch, and can be taken away.
+- In the room two slim wall chandeliers with candle lights and crystal drops hang beside the picture. They follow its size and place, share its switch, and can be taken away.
 - The wall has procedural plaster relief, corner shading, skirting and ceiling moulding.
 - `share.cmd` (`--share`) opens the site to the local network for viewing. Only this computer can add or remove pictures.
 

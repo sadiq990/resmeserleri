@@ -24,10 +24,10 @@ try {
   if (e.code !== 'ENOENT') throw e;
 }
 const store = new Store(process.env.TABLO_DATA ?? join(ROOT, 'data.json'), fetch, Date.now, process.env.UNSPLASH_ACCESS_KEY?.trim());
-// Hand-picked pictures with the designer's size, frame and wall advice. Links only, no image files.
+// Hand-picked pictures with the designer's size, frame and wall advice. Links only; the one image file is public/hero.webp.
 const PICKS = JSON.parse(readFileSync(join(ROOT, 'lib/picks.json'), 'utf8'));
 store.picks = PICKS;
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.woff2': 'font/woff2' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.woff2': 'font/woff2', '.webp': 'image/webp' };
 const VENDOR = {
   '/vendor/three/': join(ROOT, THREE_DIR),
   '/vendor/fonts/': join(ROOT, FONT_DIR),

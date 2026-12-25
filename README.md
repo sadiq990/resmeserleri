@@ -21,4 +21,4 @@ behind a password. Without it, the build leaves out the artwork from Wallhaven.
 
 ## Pictures
 
-The repository stores links, not image files. Pictures belong to their artists, photographers and museums.
+The repository stores links, not image files, except the opening picture `public/hero.webp`. Pictures belong to their artists, photographers and museums.

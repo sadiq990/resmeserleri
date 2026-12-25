@@ -27,13 +27,13 @@
       <h1 data-i18n="heroTitle"></h1>
       <p data-i18n="heroText"></p>
       <div class="hero-actions">
-        <button id="hero-room" class="primary" type="button" data-i18n="heroRoom" disabled></button>
+        <button id="hero-room" class="primary" type="button" data-i18n="heroRoom"></button>
         <a class="button" href="#gallery" data-i18n="heroBrowse"></a>
       </div>
     </div>
     <div class="hero-wall">
       <button id="hero-lamp" class="lamp" type="button" aria-pressed="false"></button>
-      <img id="hero-picture" class="frame-gold" src="/img?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F61%2FThomas_Cole_-_The_Past_-_1838.jpg%2F960px-Thomas_Cole_-_The_Past_-_1838.jpg&large" width="2000" height="1283" alt="" fetchpriority="high">
+      <button id="hero-open" type="button"><img id="hero-picture" class="frame-gold" src="/hero.webp" width="1664" height="945" alt="" fetchpriority="high"></button>
       <p id="hero-label"></p>
     </div>
   </section>
@@ -113,7 +113,7 @@
         <label><input type="radio" name="edge" value="gold"><i class="edge-gold"></i><span data-i18n="edgeGold"></span></label>
         <label><input type="radio" name="edge" value="silver"><i class="edge-silver"></i><span data-i18n="edgeSilver"></span></label>
       </fieldset>
-      <label class="range"><span data-i18n="strength"></span><input id="strength" type="range" min="0" max="100" value="55"></label>
+      <label class="range"><span data-i18n="strength"></span><input id="strength" type="range" min="0" max="100" value="0"></label>
       <fieldset id="walls" class="walls" hidden><legend data-i18n="wallColor"></legend></fieldset>
       <label id="sconces-row" class="check" hidden><input id="sconces" type="checkbox" checked><span data-i18n="sconces"></span></label>
       <div class="studio-actions">

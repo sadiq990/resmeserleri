@@ -144,6 +144,7 @@ export async function openStudio(item, url, room = false) {
   ctx.drawImage(image, 0, 0, w, h);
   source = { rgba: ctx.getImageData(0, 0, w, h).data, w, h };
   $('keep-shape').checked = true;
+  $('strength').value = 0; // every picture starts as a plain print; the visitor adds paint
   size = defaultSize(w / h);
   furnish(item);
   showSize();

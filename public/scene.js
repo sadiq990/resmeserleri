@@ -300,6 +300,46 @@ function carving() {
   return texture;
 }
 
+/** A slim wall chandelier: a turned stem, three curved arms with candle lights, and crystal drops. About 60 cm tall. */
+function wallChandelier(finish, flame, reflections) {
+  const sconce = new THREE.Group();
+  const crystal = new THREE.MeshStandardMaterial({ color: '#f4f6f8', roughness: 0.06, metalness: 0.35, envMap: reflections, envMapIntensity: 1.3, transparent: true, opacity: 0.72, flatShading: true });
+  const wax = new THREE.MeshStandardMaterial({ color: '#f3ead8', roughness: 0.6 });
+  const part = (geometry, material, x, y, z) => {
+    const mesh = new THREE.Mesh(geometry, material);
+    mesh.position.set(x, y, z);
+    mesh.castShadow = material === finish || material === wax;
+    mesh.userData.metal = material === finish;
+    sconce.add(mesh);
+    return mesh;
+  };
+  const turned = (points, segments = 24) => new THREE.LatheGeometry(new THREE.SplineCurve(points.map(([r, y]) => new THREE.Vector2(r, y))).getPoints(points.length * 6).map((p) => p.setX(Math.max(0, p.x))), segments);
+  part(turned([[0, -0.17], [0.007, -0.16], [0.004, -0.145], [0.017, -0.1], [0.025, -0.04], [0.013, 0.02], [0.006, 0.09], [0.0045, 0.19], [0.009, 0.215], [0.004, 0.235], [0.006, 0.25], [0, 0.275]], 32), finish, 0, 0, 0.01).scale.z = 0.42;
+  const cup = turned([[0.002, -0.012], [0.006, -0.006], [0.019, 0], [0.021, 0.005], [0.018, 0.004], [0.006, 0.002], [0, 0.002]]);
+  const candle = new THREE.CylinderGeometry(0.0058, 0.0058, 0.062, 16);
+  const bulb = turned([[0, 0], [0.006, 0.005], [0.0085, 0.014], [0.0055, 0.028], [0, 0.044]], 16);
+  const cut = new THREE.OctahedronGeometry(1);
+  const drop = (x, y, z, size, long = 2.1) => part(cut, crystal, x, y, z).scale.set(size, size * long, size);
+  // Each arm: how far it swings sideways, how far off the wall, and how high its cup sits.
+  for (const [x, z, y] of [[-0.115, 0.085, 0], [0.115, 0.085, 0], [0, 0.135, 0.045]]) {
+    const path = new THREE.CatmullRomCurve3([[0, -0.045, 0.014], [x * 0.35, -0.095, 0.014 + z * 0.35], [x * 0.85, -0.075 + y * 0.5, z * 0.92], [x, y - 0.012, z]].map((p) => new THREE.Vector3(...p)));
+    part(new THREE.TubeGeometry(path, 36, 0.0032, 10), finish, 0, 0, 0);
+    part(cup, finish, x, y, z);
+    part(candle, wax, x, y + 0.033, z);
+    part(bulb, flame, x, y + 0.064, z);
+    for (let i = 0; i < 5; i++) {
+      const turn = (i / 5) * Math.PI * 2 + 0.3;
+      drop(x + Math.cos(turn) * 0.019, y - 0.019, z + Math.sin(turn) * 0.019, 0.0048, 2.6);
+    }
+  }
+  // A string of beads from the foot of the stem, ending in one long drop.
+  for (let i = 0; i < 5; i++) drop(0, -0.18 - i * 0.019, 0.022, 0.0062 + i * 0.0006, 1.25);
+  drop(0, -0.298, 0.022, 0.0135, 2.2);
+  const touch = part(new THREE.BoxGeometry(0.3, 0.62, 0.17), new THREE.MeshBasicMaterial({ visible: false }), 0, -0.02, 0.085);
+  touch.castShadow = false;
+  return sconce;
+}
+
 /** The canvas block, its frame, the picture light above it and the two wall lights beside it. */
 function buildTablo(reflections) {
   const group = new THREE.Group();
@@ -325,11 +365,14 @@ function buildTablo(reflections) {
   const touch = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), new THREE.MeshBasicMaterial({ visible: false }));
   lamp.add(touch);
   // The wall lights always stay in the scene, dark when unused: adding or removing lights makes three.js rebuild every shader.
-  const opal = new THREE.MeshStandardMaterial({ color: '#fbf3e2', roughness: 0.4, emissive: '#ffd9a0', emissiveIntensity: 0 });
+  const flame = new THREE.MeshStandardMaterial({ color: '#fff4dd', roughness: 0.3, emissive: '#ffd08a', emissiveIntensity: 0 });
+  const sconceMetal = { gold: metal('#c99a45', 0.24), silver: metal('#a4a8ae', 0.22) };
   const sconces = new THREE.Group();
-  const washes = [-1, -1, 1, 1].map((side, i) => {
-    const wash = new THREE.PointLight('#ffd49a', 0, 3.2, 2);
-    wash.userData = { side, up: i % 2 ? 1 : -1 };
+  const washes = [-1, 1].map((side) => {
+    const sconce = wallChandelier(sconceMetal.gold, flame, reflections);
+    sconce.userData.side = side;
+    sconces.add(sconce);
+    const wash = new THREE.PointLight('#ffd49a', 0, 3.4, 2);
     group.add(wash);
     return wash;
   });
@@ -433,38 +476,28 @@ function buildTablo(reflections) {
     });
   }
 
-  /** One long upright light on each side: a slim metal back with an opal tube in front. */
+  /** One wall chandelier on each side, level with the middle of the picture. */
   function hangSconces() {
     const { w, h } = size;
-    const long = Math.min(0.95, Math.max(0.5, h * 0.8));
-    const away = w / 2 + frameWidth(edge, w, h) + 0.24;
-    const finish = edge === 'silver' ? nickel : brass;
-    sconces.children.forEach((part) => part.geometry.dispose());
-    sconces.clear();
-    const part = (geometry, material, x, y, z) => {
-      const mesh = new THREE.Mesh(geometry, material);
-      mesh.position.set(x, y, z);
-      mesh.castShadow = material !== opal;
-      sconces.add(mesh);
-    };
-    for (const s of [-1, 1]) {
-      part(new RoundedBoxGeometry(0.05, long, 0.014, 3, 0.005), finish, s * away, 0, 0.007);
-      part(new THREE.CapsuleGeometry(0.019, long - 0.12, 8, 24), opal, s * away, 0, 0.062);
-      for (const end of [-1, 1]) {
-        part(new THREE.CylinderGeometry(0.022, 0.022, 0.035, 28), finish, s * away, end * (long / 2 - 0.045), 0.062);
-        part(new THREE.BoxGeometry(0.014, 0.014, 0.05), finish, s * away, end * (long / 2 - 0.045), 0.03);
-      }
-    }
-    for (const wash of washes) wash.position.set(wash.userData.side * away, wash.userData.up * long * 0.27, 0.24);
+    const scale = Math.min(1.25, Math.max(0.8, 0.62 + h * 0.45));
+    const away = w / 2 + frameWidth(edge, w, h) + 0.13 + 0.13 * scale;
+    const finish = sconceMetal[edge === 'silver' ? 'silver' : 'gold'];
+    sconces.children.forEach((sconce, i) => {
+      sconce.position.x = sconce.userData.side * away;
+      sconce.scale.setScalar(scale);
+      for (const part of sconce.children) if (part.userData.metal) part.material = finish;
+      washes[i].position.set(sconce.position.x, 0.1 * scale, 0.26 * scale);
+    });
   }
 
   function shine() {
-    opal.emissiveIntensity = glowing * 1.5;
-    for (const wash of washes) wash.intensity = sconces.visible ? glowing * 0.34 : 0;
+    flame.emissiveIntensity = glowing * 2.6;
+    for (const wash of washes) wash.intensity = sconces.visible ? glowing * 0.75 : 0;
   }
   rebuild();
   return {
     group,
+    block,
     lamp: touch,
     sconces,
     showSconces(on) { sconces.visible = on; shine(); },
@@ -476,7 +509,7 @@ function buildTablo(reflections) {
       shine();
       glow.emissiveIntensity = amount * 2.4;
       for (const spot of spots) spot.intensity = amount * 2.6 * Math.sqrt(Math.max(0.3, size.h));
-      for (const m of [...Object.values(gilt), brass, nickel]) m.envMapIntensity = 1 - 0.62 * amount;
+      for (const m of [...Object.values(gilt), ...Object.values(sconceMetal), brass, nickel]) m.envMapIntensity = 1 - 0.62 * amount;
     },
     get size() { return size; },
     setSize(next) { size = next; rebuild(); },

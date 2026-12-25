@@ -29,13 +29,18 @@ let style = 'all'; // which kind of picture Main shows
 let topicItems = { masters: [] };
 let current = null;
 
-const HERO = 'photo-116441194'; // the painting in index.html
+// The owner's own picture, shown first. It is a file of this site, not a link.
+const HERO = {
+  id: 'hero', from: 'own', image: '/hero.webp', original: '/hero.webp', width: 1664, height: 945,
+  title: { en: 'The knight and the castle town', az: 'Cəngavər və qala şəhəri' },
+  advice: { width: 130, edge: 'gold', wall: '#f0e6d0', note: { en: 'A gold frame on a cream wall suits the warm light.', az: 'İsti işığa krem divarda qızıl çərçivə yaraşır.' } },
+};
 const PAGE = 24; // pictures hung at once
 let limit = PAGE;
 let shown = []; // the row of pictures the viewer steps through
 
 // Unsplash photos must come from Unsplash's own addresses; the rest go through our image resizer.
-export const imageUrl = (item, large = false) => item.from === 'unsplash' ? item.image.replace(/([?&]w=)\d+/, `$1${large ? 1920 : 1080}`) : `/img?u=${encodeURIComponent(item.original ?? item.image)}${large ? '&large' : ''}`;
+export const imageUrl = (item, large = false) => item.from === 'own' ? item.image : item.from === 'unsplash' ? item.image.replace(/([?&]w=)\d+/, `$1${large ? 1920 : 1080}`) : `/img?u=${encodeURIComponent(item.original ?? item.image)}${large ? '&large' : ''}`;
 
 async function api(path, body) {
   let res, data;
@@ -219,9 +224,12 @@ function openViewer(item) {
     $('viewer-print').href = original;
     $('viewer-print-note').textContent = t('printNote', { w: item.width, h: item.height, cm: printWidth(item) });
   }
-  $('viewer-link').href = item.link;
-  $('viewer-link').textContent = t(OPEN_LABEL[item.from]);
-  $('viewer-keep').hidden = onWall;
+  $('viewer-link').hidden = !item.link;
+  if (item.link) {
+    $('viewer-link').href = item.link;
+    $('viewer-link').textContent = t(OPEN_LABEL[item.from]);
+  }
+  $('viewer-keep').hidden = onWall || item.from === 'own';
   $('viewer-remove').hidden = !onWall;
   if (!$('viewer').open) $('viewer').showModal();
 }
@@ -270,8 +278,11 @@ $('more').onclick = () => {
 $('hero-lamp').onclick = () => setHeroLight($('hero-lamp').getAttribute('aria-pressed') !== 'true');
 $('hero-room').onclick = async () => {
   const { openStudio } = await import('./studio.js');
-  const item = topicItems.main.find((i) => i.id === HERO);
-  openStudio(item, imageUrl(item, true), true);
+  openStudio(HERO, imageUrl(HERO), true);
+};
+$('hero-open').onclick = () => {
+  shown = [HERO];
+  morph($('hero-picture'), () => openViewer(HERO));
 };
 $('viewer-print').addEventListener('click', () => { if (current.from === 'unsplash' && !state.guest) api('/api/used', { id: current.id }).catch(() => {}); });
 $('viewer-remove').onclick = async () => {
@@ -299,10 +310,7 @@ function render() {
   $('lang').textContent = lang === 'en' ? 'Azərbaycanca' : 'English';
   renderMine();
   showTopic(topic, true);
-  const hero = topicItems.main?.find((i) => i.id === HERO);
-  $('hero-room').disabled = !hero;
-  $('hero-label').textContent = hero ? `${words(hero.title)}. ${hero.detail}` : '';
-  $('hero-picture').alt = hero ? words(hero.title) : '';
+  $('hero-label').textContent = $('hero-picture').alt = words(HERO.title);
   setHeroLight($('hero-lamp').getAttribute('aria-pressed') === 'true');
 }
 
